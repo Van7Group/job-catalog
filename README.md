@@ -57,7 +57,7 @@ file, so it needs no internet.
 The catalog is plain JSON, no authentication, stable field names.
 
 ```
-https://raw.githubusercontent.com/FindLyTen/job-catalog/main/data.json
+https://raw.githubusercontent.com/Van7Group/job-catalog/main/data.json
 ```
 
 Shape:

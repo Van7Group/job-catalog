@@ -8,7 +8,7 @@ AI agents. There is no application code to run except an optional local Flask ap
 - `data.json` — the catalog. Keys: `cats` (id, name, color, subs) and `items`
   (id, name, url, tags, cat, sub). Stable field names; do not rename.
 - Raw URL used by consumers:
-  `https://raw.githubusercontent.com/FindLyTen/job-catalog/main/data.json`
+  `https://raw.githubusercontent.com/Van7Group/job-catalog/main/data.json`
 - `clients_parser` (external) reads `items[].id, tags, sub, name, url`.
 - Do not change `data.json` unless the task explicitly asks to edit the catalog.
 
