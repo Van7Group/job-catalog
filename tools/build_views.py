@@ -36,16 +36,25 @@ COUNTRY_ALIAS = {
     "uae": "United Arab Emirates",
 }
 EUROPE = {
-    "Austria", "Belgium", "Bosnia", "Bulgaria", "Croatia", "Cyprus", "Czechia",
+    "Armenia", "Austria", "Belgium", "Bosnia", "Bulgaria", "Croatia", "Cyprus", "Czechia",
     "Denmark", "Estonia", "Finland", "France", "Georgia", "Germany", "Greece",
     "Hungary", "Iceland", "Ireland", "Italy", "Latvia", "Lithuania", "Moldova",
     "Netherlands", "Norway", "Poland", "Portugal", "Romania", "Serbia",
-    "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "United Kingdom",
+    "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "Ukraine",
+    "United Kingdom",
 }
 NORTH_AMERICA = {"United States", "Canada"}
 LATIN_AMERICA = {"Brazil", "Chile"}
-ASIA_PACIFIC = {"Australia", "China", "Japan", "New Zealand", "Singapore", "Vietnam"}
+ASIA_PACIFIC = {"Australia", "China", "India", "Japan", "Kazakhstan", "New Zealand",
+                "Singapore", "Vietnam"}
 MIDDLE_EAST = {"United Arab Emirates"}
+COUNTRIES = EUROPE | NORTH_AMERICA | LATIN_AMERICA | ASIA_PACIFIC | MIDDLE_EAST
+# Tags that describe a topic, not a place. A tag that is neither here nor in the
+# country lists above makes the build print a warning and the tests fail.
+TOPIC_TAGS = {
+    "ai", "construction", "contract", "defense", "devops", "devrel", "esg",
+    "flexible", "space", "startups", "tvet", "wordpress",
+}
 REGIONS = ["Europe", "North America", "Latin America", "Asia-Pacific",
            "Middle East", "Remote / Global", "No region tag"]
 
@@ -106,15 +115,21 @@ EXTRA_SUBS = {
 }
 
 FORBIDDEN = [
-    re.compile(r"\bM[a]xim\b", re.I),
-    re.compile(r"max[s]mirnov", re.I),
-    re.compile(r"\bS[m]irnov\b", re.I),
-    re.compile(r"Ch[i]sinau", re.I),
-    re.compile(r"gm[a]il\.com", re.I),
+    re.compile(r"[\w.+-]+@gm[a]il\.com", re.I),
     re.compile(r"gh[pousr]_[A-Za-z0-9]{20,}"),
     re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
     re.compile(r"BEGIN [A-Z ]*PRIVATE KEY"),
 ]
+# Optional, not in git: one regular expression per line (own name, city, ...).
+LOCAL_FORBIDDEN = ROOT / "tools" / "forbidden.local.txt"
+
+
+def forbidden_patterns() -> list[re.Pattern]:
+    if not LOCAL_FORBIDDEN.exists():
+        print("NOTE tools/forbidden.local.txt is missing: personal words are not checked")
+        return FORBIDDEN
+    lines = LOCAL_FORBIDDEN.read_text(encoding="utf-8").splitlines()
+    return FORBIDDEN + [re.compile(x.strip(), re.I) for x in lines if x.strip()]
 
 
 def sha256(path: Path) -> str:
@@ -147,15 +162,20 @@ def normalize_url(u: str) -> str:
 
 
 def country_of(tag: str) -> str | None:
-    key = tag.strip().lower()
-    if key in STATUS_TAGS:
-        return None
-    return COUNTRY_ALIAS.get(key, tag.strip())
+    """Country name for a country tag, None for status, topic and unknown tags."""
+    name = COUNTRY_ALIAS.get(tag.strip().lower(), tag.strip())
+    return name if name in COUNTRIES else None
+
+
+def unknown_tags(data: dict) -> list[str]:
+    known = STATUS_TAGS | TOPIC_TAGS
+    return sorted({t for it in data["items"] for t in (it.get("tags") or [])
+                   if t.strip().lower() not in known and not country_of(t)})
 
 
 def regions_of(countries: list[str], remote: bool, has_eu: bool) -> list[str]:
     out = []
-    if any(c in EUROPE for c in countries):
+    if has_eu or any(c in EUROPE for c in countries):
         out.append("Europe")
     if any(c in NORTH_AMERICA for c in countries):
         out.append("North America")
@@ -165,12 +185,10 @@ def regions_of(countries: list[str], remote: bool, has_eu: bool) -> list[str]:
         out.append("Asia-Pacific")
     if any(c in MIDDLE_EAST for c in countries):
         out.append("Middle East")
-    if remote or has_eu or not countries:
+    if remote:
         out.append("Remote / Global")
     if not out:
         out.append("No region tag")
-    if not countries and not remote and not has_eu:
-        out = ["No region tag"]
     return sorted(set(out), key=REGIONS.index)
 
 
@@ -244,6 +262,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Job Catalog — __COUNT__ sources</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M8 11h16v12H8zM13 11V8h6v3' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
 <style>
 :root{
   --bg:#f7f8fa; --panel:#ffffff; --ink:#17202a; --muted:#667085;
@@ -276,12 +295,14 @@ details.cat>summary{list-style:none;cursor:pointer;display:flex;align-items:cent
 details.cat>summary::-webkit-details-marker{display:none}
 details.cat>summary .chev{margin-left:auto;color:#98a2b3;transition:transform .15s ease;font-size:13px}
 details.cat[open]>summary .chev{transform:rotate(90deg)}
+.cname{font:inherit;letter-spacing:inherit;margin:0}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 4px rgba(0,0,0,.03)}
 .cnt{font-weight:600;color:var(--muted);font-size:13px;background:var(--chip);border-radius:999px;padding:2px 9px;line-height:1.6}
 .catbody{padding:2px 18px 16px;border-top:1px solid var(--line)}
 .subgroup{margin-top:14px}
 .subgroup h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 7px;display:flex;align-items:center;gap:8px}
 .subgroup ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:2px 14px}
+.item[hidden]{display:none}
 .item{display:flex;align-items:baseline;gap:7px;padding:7px 9px;border-radius:9px;min-width:0}
 .item:hover{background:#f8fafc}
 .item a{font-weight:550;overflow-wrap:anywhere}
@@ -314,7 +335,7 @@ footer code{background:var(--chip);border-radius:5px;padding:1px 5px}
       <label class="chk"><input id="frem" type="checkbox"> Remote only</label>
     </div>
     <div class="statusbar">
-      <span><b id="shown">__COUNT__</b> of __COUNT__ shown</span>
+      <span aria-live="polite"><b id="shown">__COUNT__</b> of __COUNT__ shown</span>
       <span class="spacer"></span>
       <button class="btn" id="expand" type="button">Expand all</button>
       <button class="btn" id="collapse" type="button">Collapse all</button>
@@ -361,10 +382,10 @@ for (const c of CATS){
   det.dataset.cat = c.id;
   const sum = el('summary');
   const dot = el('span','dot'); dot.style.background = c.color || '#64748b';
-  const name = el('span','cname', c.name);
+  const name = el('h2','cname', c.name);
   const cnt = el('span','cnt', String(byCat.get(c.id).length));
   cnt.dataset.total = String(byCat.get(c.id).length);
-  const chev = el('span','chev','▶');
+  const chev = el('span','chev','▶'); chev.setAttribute('aria-hidden','true');
   sum.append(dot, name, cnt, chev);
   det.append(sum);
 
@@ -449,7 +470,7 @@ function filtersActive(){
 }
 
 function applyFilters(autoOpen){
-  const term = q.value.trim().toLowerCase();
+  const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const cid = fcat.value, sid = fsub.value, co = fco.value, rg = frg.value, rem = frem.checked;
   let total = 0; let anyCat = false;
   for (const det of nodes){
@@ -463,7 +484,7 @@ function applyFilters(autoOpen){
         if (ok && co && !('|'+li.dataset.co+'|').includes('|'+co+'|')) ok = false;
         if (ok && rg && !('|'+li.dataset.rg+'|').includes('|'+rg+'|')) ok = false;
         if (ok && rem && li.dataset.rem !== '1') ok = false;
-        if (ok && term && !li.dataset.search.includes(term)) ok = false;
+        if (ok && !terms.every(t => li.dataset.search.includes(t))) ok = false;
         li.hidden = !ok;
         if (ok) subShown++;
       }
@@ -623,7 +644,7 @@ def write_mindmap(cats, items, meta, html_out: Path, md_out: Path) -> None:
 <script src="vendor/mermaid.min.js"></script>
 <script>
   if (window.mermaid) {{
-    mermaid.initialize({{startOnLoad:true, securityLevel:'loose', theme:'base',
+    mermaid.initialize({{startOnLoad:true, securityLevel:'strict', theme:'base',
       themeVariables:{{fontFamily:'-apple-system,Segoe UI,Roboto,Arial,sans-serif', fontSize:'14px', primaryColor:'#eff4ff', primaryBorderColor:'#2563eb', lineColor:'#98a2b3'}},
       mindmap:{{padding:14, maxNodeWidth:280}}}});
   }} else {{
@@ -732,7 +753,7 @@ def write_machine(cats, items, meta, out_dir: Path) -> dict:
             "counts": "Totals: items, categories, subcategories, items_with_country, remote_items, items_without_subcategory_in_source, doubtful_subcategories.",
             "categories": "Array of {id, name, color, count, subcategories:[{id,name,count,source}]}; source=data means the subcategory exists in data.json, source=view means it was added for display.",
             "countries": "Array of {name, count}, derived from tags.",
-            "regions": "Array of {name, count}, derived from country tags and the Remote/EU tags.",
+            "regions": "Array of {name, count}, derived from country tags and the Remote/EU tags (EU counts as Europe).",
         },
         "item_fields": {
             "schema": "job-catalog-index-v1.item",
@@ -765,9 +786,10 @@ def write_machine(cats, items, meta, out_dir: Path) -> dict:
 
 def scan_forbidden(files: list[Path]) -> None:
     hits = []
+    patterns = forbidden_patterns()
     for p in files:
         text = p.read_text(encoding="utf-8", errors="replace")
-        for rx in FORBIDDEN:
+        for rx in patterns:
             if rx.search(text):
                 hits.append(f"{p.name}: {rx.pattern}")
     if hits:
@@ -780,7 +802,6 @@ def main() -> int:
     cats, _ = build_cats(data)
     items = enrich(data, cats)
 
-    tag_counts = {}
     country_counts = {}
     for it in items:
         for co in it["countries"]:
@@ -816,6 +837,8 @@ def main() -> int:
     if "const ITEMS =" not in page or data["items"][0]["url"] not in page:
         raise SystemExit("catalog.html looks empty")
 
+    for tag in unknown_tags(data):
+        print(f"WARNING unknown tag {tag!r}: add it to a country list or TOPIC_TAGS")
     print(f"OK data.json sha256={src_hash}")
     print(f"OK {len(items)} items, {len(cats)} categories, {index['counts']['subcategories']} subcategories")
     print(f"OK doubtful={index['counts']['doubtful_subcategories']} countries={len(country_counts)} remote={index['counts']['remote_items']}")

@@ -1,6 +1,6 @@
 # Job Catalog — readable index
 
-900 sources in 18 categories. Generated 2026-12-28 16:48 UTC from `data.json` (sha256 `2ae52341c3eab25b…`).
+900 sources in 18 categories. Generated 2026-12-28 17:27 UTC from `data.json` (sha256 `2ae52341c3eab25b…`).
 
 `data.json` itself is not changed. Country in names, filled subcategories and the `(view)` note are display-only. `(view)` means the subcategory was added in this index because the data file has none.
 
@@ -37,7 +37,7 @@
 - [Crunchboard (United States)](<https://www.crunchboard.com/>) — USA
 - [devjobsscanner](<https://www.devjobsscanner.com/>)
 - [DevRel Careers (Portugal +1)](<https://devrelcareers.com/>) — Portugal, Spain
-- [DevRel Jobs (DevRel)](<https://www.devreljob.com/>) — Remote, DevRel
+- [DevRel Jobs](<https://www.devreljob.com/>) — Remote, DevRel
 - [Devremote](<https://devremote.io/>) — Remote
 - [Dice](<https://www.dice.com/home-feed>)
 - [Digital Jobs](<https://www.digitaljobs.com/>)
@@ -165,7 +165,7 @@
 - [Jobs in Flutter](<https://jobsinflutter.com/>)
 - [Jobs in JS (China +5)](<https://jobsinjs.com/>) — China, Australia, Brazil, Belgium, Germany, Japan
 - [Jobs in Rust](<https://jobsinrust.com/>)
-- [Jobs WordPress (WordPress)](<https://jobs.wordpress.net/>) — WordPress
+- [Jobs WordPress](<https://jobs.wordpress.net/>) — WordPress
 - [JS Remotely](<https://jsremotely.com/>) — Remote
 - [JsJobbs](<https://jsjobbs.com/>)
 - [Larajobs](<https://larajobs.com/?via=300194>)
@@ -251,8 +251,8 @@
 - [Bot Jobs](<https://bot-jobs.com/>)
 - [Data Science Jobs](<https://datasciencejobs.com/>)
 - [Deep Learning Jobs](<https://www.deeplearningjobs.com/>)
-- [ExploreJobs.ai (AI +1)](<https://explorejobs.ai/>) — AI, Startups
-- [Jobs in AI (AI)](<https://jobsinai.com/>) — AI
+- [ExploreJobs.ai](<https://explorejobs.ai/>) — AI, Startups
+- [Jobs in AI](<https://jobsinai.com/>) — AI
 - [MLjobs](<https://mljobs.io/>)
 - [MoAIJobs](<https://www.moaijobs.com/>)
 - [Next AI Jobs](<https://nextaijobs.com/>)
@@ -294,7 +294,7 @@
 ### Cloud & Sysadmin — 12
 
 - [DevOps Jobs](<https://devopsjobs.io/>)
-- [DevOps Remotely (DevOps)](<https://devopsremotely.com/>) — Remote, DevOps
+- [DevOps Remotely](<https://devopsremotely.com/>) — Remote, DevOps
 - [DevOpsJobs](<https://devopsjobs.app/>)
 - [DevOpsJobs.com (United States)](<https://devopsjobs.com/>) — USA
 - [DevOpsProjectsHQ](<https://devopsprojectshq.com/>)
@@ -681,7 +681,7 @@
 - [Jobs In Education (Australia +1)](<https://jobsineducation.com/>) — Australia, Canada
 - [Online Education Jobs](<https://onlineeducationjobs.com/>)
 - [Teast (China +1)](<https://teast.co/>) — China, Japan
-- [TVET Jobs (TVET)](<https://tvetjobs.org/>) — TVET
+- [TVET Jobs](<https://tvetjobs.org/>) — TVET
 - [Vietnam Teaching Jobs (Vietnam)](<https://vietnamteachingjobs.com/>) — Vietnam
 
 ### Higher Ed — 6
@@ -717,7 +717,7 @@
 
 ### Green & Sustainability — 4
 
-- [ESG Career (United Kingdom +1)](<https://esg-career.com/>) — UK, ESG
+- [ESG Career (United Kingdom)](<https://esg-career.com/>) — UK, ESG
 - [Green Jobs](<https://greenjobs.com/>)
 - [Sustainablejobs nl (Belgium)](<https://sustainablejobs.nl/>) — Belgium
 - [Work In Green](<https://workingreen.jobs/>)
@@ -774,7 +774,7 @@
 
 - [Anyreality](<https://anyreality.jobboardly.com/>)
 - [AR VR Jobs](<https://www.arvrjobs.dev/>)
-- [Defense and Space Jobs (United States +2)](<https://www.criticalobjective.com/>) — USA, Defense, Space
+- [Defense and Space Jobs (United States)](<https://www.criticalobjective.com/>) — USA, Defense, Space
 - [EuroScienceJobs (Germany)](<https://www.eurosciencejobs.com/>) — Germany
 - [Jobs in Quantum](<https://jobsinquantum.com/>)
 - [Jobs in XR](<https://jobsinxr.com/>)
@@ -802,7 +802,7 @@
 - [ArchJobs (United Kingdom)](<https://www.archjobs.co.uk/>) — UK
 - [EuroEngineerJobs (Belgium +1)](<https://www.euroengineerjobs.com/>) — Belgium, Germany
 - [HelveJobs (Switzerland)](<https://helvejobs.com/>) — Switzerland
-- [Quantity Surveyor Jobs UK (United Kingdom +1)](<https://quantitysurveyorjobs.uk/>) — UK, Construction
+- [Quantity Surveyor Jobs UK (United Kingdom)](<https://quantitysurveyorjobs.uk/>) — UK, Construction
 
 ### Sports — 4
 
@@ -847,7 +847,7 @@
 - [Find Work](<https://find.work/>)
 - [Fiverr](<https://www.fiverr.com/>) — Freelance
 - [Flex Jobs](<https://www.flexjobs.com/jobs>)
-- [FlexHired (Flexible)](<https://flexhired.com/>) — Remote, Flexible
+- [FlexHired](<https://flexhired.com/>) — Remote, Flexible
 - [Flowremote](<https://www.flowremote.io/>) — Remote
 - [Found Role](<https://www.foundrole.com/jobs>)
 - [Freelancer Map](<https://www.freelancermap.com/>) — Freelance
@@ -856,7 +856,7 @@
 - [Global Sponsor Hub](<https://globalsponsorhub.com/>)
 - [Guru](<https://www.guru.com/>)
 - [Hackerx](<https://hackerx.org/jobs>)
-- [HireBase (United States +1)](<https://www.hirebase.org/>) — USA, AI
+- [HireBase (United States)](<https://www.hirebase.org/>) — USA, AI
 - [HireBasis](<https://www.hirebasis.com/find-work>)
 - [Hiring Cafe](<https://hiringcafe.com/>)
 - [I REMOTE](<https://Iloveremote.io/>) — Remote
@@ -986,7 +986,7 @@
 - [C&C Search (United Kingdom)](<https://www.candcsearch.co.uk/jobs>) — UK
 - [CareerCount (Belgium)](<https://careercount.be/>) — Belgium
 - [Carga del Trabalhos (Portugal)](<https://cargadetrabalhos.pt/>) — Portugal
-- [Contractor Jobs (United Kingdom +1)](<https://www.contractorjobs.co.uk/>) — UK, Contract
+- [Contractor Jobs (United Kingdom)](<https://www.contractorjobs.co.uk/>) — UK, Contract
 - [CV Bankas (Lithuania)](<https://ru.cvbankas.lt/>) — Lithuania
 - [CV Keskus (Estonia)](<https://www.cvkeskus.ee/>) — Estonia
 - [CV Library (United Kingdom)](<https://www.cv-library.co.uk/>) — UK

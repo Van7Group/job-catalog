@@ -1,6 +1,6 @@
 {
   "schema": "job-catalog-index-v1",
-  "generated_at": "2026-12-28 16:48 UTC",
+  "generated_at": "2026-12-28 17:27 UTC",
   "source": {
     "path": "data.json",
     "sha256": "2ae52341c3eab25b8ec9f0493540c130083c2bc12b9ee59436c495cf9fa7af78",
@@ -13,7 +13,7 @@
     "items": 900,
     "categories": 18,
     "subcategories": 60,
-    "items_with_country": 302,
+    "items_with_country": 295,
     "remote_items": 105,
     "items_without_subcategory_in_source": 37,
     "doubtful_subcategories": 37
@@ -626,10 +626,6 @@
       "count": 4
     },
     {
-      "name": "AI",
-      "count": 3
-    },
-    {
       "name": "Bulgaria",
       "count": 3
     },
@@ -698,35 +694,7 @@
       "count": 1
     },
     {
-      "name": "Construction",
-      "count": 1
-    },
-    {
-      "name": "Contract",
-      "count": 1
-    },
-    {
       "name": "Croatia",
-      "count": 1
-    },
-    {
-      "name": "Defense",
-      "count": 1
-    },
-    {
-      "name": "DevOps",
-      "count": 1
-    },
-    {
-      "name": "DevRel",
-      "count": 1
-    },
-    {
-      "name": "ESG",
-      "count": 1
-    },
-    {
-      "name": "Flexible",
       "count": 1
     },
     {
@@ -748,28 +716,12 @@
     {
       "name": "Slovakia",
       "count": 1
-    },
-    {
-      "name": "Space",
-      "count": 1
-    },
-    {
-      "name": "Startups",
-      "count": 1
-    },
-    {
-      "name": "TVET",
-      "count": 1
-    },
-    {
-      "name": "WordPress",
-      "count": 1
     }
   ],
   "regions": [
     {
       "name": "Europe",
-      "count": 196
+      "count": 225
     },
     {
       "name": "North America",
@@ -781,7 +733,7 @@
     },
     {
       "name": "Asia-Pacific",
-      "count": 43
+      "count": 46
     },
     {
       "name": "Middle East",
@@ -789,11 +741,11 @@
     },
     {
       "name": "Remote / Global",
-      "count": 124
+      "count": 105
     },
     {
       "name": "No region tag",
-      "count": 512
+      "count": 497
     }
   ]
 }

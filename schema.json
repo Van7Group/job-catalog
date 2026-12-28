@@ -17,7 +17,7 @@
     "counts": "Totals: items, categories, subcategories, items_with_country, remote_items, items_without_subcategory_in_source, doubtful_subcategories.",
     "categories": "Array of {id, name, color, count, subcategories:[{id,name,count,source}]}; source=data means the subcategory exists in data.json, source=view means it was added for display.",
     "countries": "Array of {name, count}, derived from tags.",
-    "regions": "Array of {name, count}, derived from country tags and the Remote/EU tags."
+    "regions": "Array of {name, count}, derived from country tags and the Remote/EU tags (EU counts as Europe)."
   },
   "item_fields": {
     "schema": "job-catalog-index-v1.item",
