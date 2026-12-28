@@ -2,7 +2,7 @@
 
 # Job Catalog
 
-**899 curated job-search sources in 18 categories** — job boards, remote-first
+**900 curated job-search sources in 18 categories** — job boards, remote-first
 platforms, stack-specific boards, startups, gamedev, AI & Data, regional boards
 for Europe/US/Asia, plus niche and industry lists.
 
@@ -20,7 +20,7 @@ Focus: Moldova / EU market, entry to middle level. Everything is public.
 | Interactive catalog | [`catalog.html`](catalog.html) | download and double-click — works offline |
 | Readable index | [`INDEX.md`](INDEX.md) | browse here on GitHub, by category and subcategory |
 | Mind map | [`mindmap.md`](mindmap.md) | renders on GitHub; offline version: [`mindmap.html`](mindmap.html) |
-| Raw data | [`data.json`](data.json) | 899 sources, source of truth |
+| Raw data | [`data.json`](data.json) | 900 sources, source of truth |
 | Machine index | [`index.json`](index.json) | counts, categories, per-subcategory source list |
 | Flat index | [`index.jsonl`](index.jsonl) | one source per line, enriched |
 | Format | [`schema.json`](schema.json) | plain description of every field |
@@ -34,7 +34,7 @@ file, so it needs no internet.
 | # | Category | Sources | Subcategories |
 |---|---|---|---|
 | 1 | [General Job Boards](INDEX.md#general-job-boards) | 356 | Global, Europe, Ukraine, Americas, Asia-Pacific |
-| 2 | [Development](INDEX.md#development) | 187 | Remote-first, Regional, Stack boards, Startups, Gamedev, AI & Data |
+| 2 | [Development](INDEX.md#development) | 188 | Remote-first, Regional, Stack boards, Startups, Gamedev, AI & Data |
 | 3 | [Industry Niche](INDEX.md#industry-niche) | 67 | Diversity, Outdoor & Seasonal, Science & Space, Ecommerce, Property, Architecture & Engineering, Sports, Aviation |
 | 4 | [Ops & Logistics](INDEX.md#ops--logistics) | 37 | Construction, Skilled Trades, Logistics & Trade, Hospitality, Energy & Utilities |
 | 5 | [AI & Data](INDEX.md#ai--data) | 32 | AI & ML, Data & Analytics |
@@ -75,7 +75,7 @@ Shape:
 - Use `index.jsonl` if you want a flat list: one source per line, already joined
   with category and subcategory names, plus display-only fields (`country`,
   `region`, `remote`, `view_sub`).
-- Use `index.json` to get category/subcategory counts without scanning 899 lines.
+- Use `index.json` to get category/subcategory counts without scanning 900 lines.
 - `schema.json` describes every field in plain words.
 - `data.json` is the source of truth and never changes when views are rebuilt.
 
@@ -89,7 +89,7 @@ python3 tools/build_views.py
 
 It reads `data.json`, writes `catalog.html`, `INDEX.md`, `mindmap.md`,
 `mindmap.html`, `index.json`, `index.jsonl`, `schema.json`, validates the result
-(all 899 URLs present, JSON parses, no personal data) and prints a summary.
+(all 900 URLs present, JSON parses, no personal data) and prints a summary.
 
 View-only enrichment does **not** touch `data.json`:
 

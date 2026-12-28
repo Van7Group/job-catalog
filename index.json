@@ -1,19 +1,19 @@
 {
   "schema": "job-catalog-index-v1",
-  "generated_at": "2026-10-28 20:29 UTC",
+  "generated_at": "2026-12-28 16:48 UTC",
   "source": {
     "path": "data.json",
-    "sha256": "65649f66c797746593c19dce19852145c70ed22d02b40c104cada0c75e8f6598",
-    "bytes": 178083,
-    "items": 899,
+    "sha256": "2ae52341c3eab25b8ec9f0493540c130083c2bc12b9ee59436c495cf9fa7af78",
+    "bytes": 178504,
+    "items": 900,
     "categories": 18,
     "modified": false
   },
   "counts": {
-    "items": 899,
+    "items": 900,
     "categories": 18,
     "subcategories": 60,
-    "items_with_country": 301,
+    "items_with_country": 302,
     "remote_items": 105,
     "items_without_subcategory_in_source": 37,
     "doubtful_subcategories": 37
@@ -23,7 +23,7 @@
       "id": "dev",
       "name": "Development",
       "color": "#3b82f6",
-      "count": 187,
+      "count": 188,
       "subcategories": [
         {
           "id": "remote",
@@ -52,7 +52,7 @@
         {
           "id": "gamedev",
           "name": "Gamedev",
-          "count": 7,
+          "count": 8,
           "source": "data"
         },
         {
@@ -594,15 +594,19 @@
       "count": 9
     },
     {
+      "name": "Poland",
+      "count": 6
+    },
+    {
       "name": "Vietnam",
       "count": 6
     },
     {
-      "name": "Netherlands",
+      "name": "Lithuania",
       "count": 5
     },
     {
-      "name": "Poland",
+      "name": "Netherlands",
       "count": 5
     },
     {
@@ -614,7 +618,7 @@
       "count": 4
     },
     {
-      "name": "Lithuania",
+      "name": "Czechia",
       "count": 4
     },
     {
@@ -626,7 +630,11 @@
       "count": 3
     },
     {
-      "name": "Czechia",
+      "name": "Bulgaria",
+      "count": 3
+    },
+    {
+      "name": "Estonia",
       "count": 3
     },
     {
@@ -642,11 +650,15 @@
       "count": 3
     },
     {
+      "name": "Serbia",
+      "count": 3
+    },
+    {
       "name": "Sweden",
       "count": 3
     },
     {
-      "name": "Bulgaria",
+      "name": "Cyprus",
       "count": 2
     },
     {
@@ -654,7 +666,7 @@
       "count": 2
     },
     {
-      "name": "Estonia",
+      "name": "Georgia",
       "count": 2
     },
     {
@@ -666,12 +678,20 @@
       "count": 2
     },
     {
+      "name": "Latvia",
+      "count": 2
+    },
+    {
       "name": "Moldova",
       "count": 2
     },
     {
-      "name": "Serbia",
+      "name": "Slovenia",
       "count": 2
+    },
+    {
+      "name": "Armenia",
+      "count": 1
     },
     {
       "name": "Bosnia",
@@ -687,10 +707,6 @@
     },
     {
       "name": "Croatia",
-      "count": 1
-    },
-    {
-      "name": "Cyprus",
       "count": 1
     },
     {
@@ -714,10 +730,6 @@
       "count": 1
     },
     {
-      "name": "Georgia",
-      "count": 1
-    },
-    {
       "name": "Hungary",
       "count": 1
     },
@@ -730,15 +742,11 @@
       "count": 1
     },
     {
-      "name": "Latvia",
+      "name": "Kazakhstan",
       "count": 1
     },
     {
       "name": "Slovakia",
-      "count": 1
-    },
-    {
-      "name": "Slovenia",
       "count": 1
     },
     {
@@ -761,7 +769,7 @@
   "regions": [
     {
       "name": "Europe",
-      "count": 195
+      "count": 196
     },
     {
       "name": "North America",

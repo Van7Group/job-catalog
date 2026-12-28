@@ -8486,6 +8486,27 @@
         "Space"
       ],
       "sub": "science"
+    },
+    {
+      "cat": "dev",
+      "id": "u2026122801",
+      "name": "GameDev Studios (stmihan)",
+      "url": "https://gd.stmihan.com/",
+      "tags": [
+        "Poland",
+        "Cyprus",
+        "Serbia",
+        "Czechia",
+        "Estonia",
+        "Lithuania",
+        "Georgia",
+        "Bulgaria",
+        "Armenia",
+        "Kazakhstan",
+        "Latvia",
+        "Slovenia"
+      ],
+      "sub": "gamedev"
     }
   ]
 }

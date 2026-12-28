@@ -1,12 +1,12 @@
 # Job Catalog — readable index
 
-899 sources in 18 categories. Generated 2026-10-28 20:29 UTC from `data.json` (sha256 `65649f66c7977465…`).
+900 sources in 18 categories. Generated 2026-12-28 16:48 UTC from `data.json` (sha256 `2ae52341c3eab25b…`).
 
 `data.json` itself is not changed. Country in names, filled subcategories and the `(view)` note are display-only. `(view)` means the subcategory was added in this index because the data file has none.
 
 ## Contents
 
-- [Development](#development) — 187
+- [Development](#development) — 188
 - [AI & Data](#ai--data) — 32
 - [DevOps & Infra](#devops--infra) — 20
 - [Design & Creative](#design--creative) — 30
@@ -27,7 +27,7 @@
 
 ## Development
 
-187 sources in this category.
+188 sources in this category.
 
 ### Remote-first — 37
 
@@ -215,8 +215,9 @@
 - [YCombinator Jobs](<https://www.ycombinator.com/jobs>)
 - [ZeroHero](<https://www.zerohero.net/>)
 
-### Gamedev — 7
+### Gamedev — 8
 
+- [GameDev Studios (stmihan) (Poland +11)](<https://gd.stmihan.com/>) — Poland, Cyprus, Serbia, Czechia, Estonia, Lithuania, Georgia, Bulgaria, Armenia, Kazakhstan, Latvia, Slovenia
 - [GameDevJobs.com](<https://gamedevjobs.com/>)
 - [gamejobs work (China +3)](<https://gamejobs.work/>) — China, Brazil, Japan, NZ
 - [Hitmarker](<https://hitmarker.net/jobs>)
