@@ -2,7 +2,7 @@
 
 # Job Catalog
 
-**900 curated job-search sources in 18 categories** — job boards, remote-first
+**819 curated job-search sources in 18 categories** — job boards, remote-first
 platforms, stack-specific boards, startups, gamedev, AI & Data, regional boards
 for Europe/US/Asia, plus niche and industry lists.
 
@@ -20,7 +20,7 @@ Focus: Moldova / EU market, entry to middle level. Everything is public.
 | Interactive catalog | [`catalog.html`](catalog.html) | download and double-click — works offline |
 | Readable index | [`INDEX.md`](INDEX.md) | browse here on GitHub, by category and subcategory |
 | Mind map | [`mindmap.md`](mindmap.md) | renders on GitHub; offline version: [`mindmap.html`](mindmap.html) |
-| Raw data | [`data.json`](data.json) | 900 sources, source of truth |
+| Raw data | [`data.json`](data.json) | 819 sources, source of truth |
 | Machine index | [`index.json`](index.json) | counts, categories, per-subcategory source list |
 | Flat index | [`index.jsonl`](index.jsonl) | one source per line, enriched |
 | Format | [`schema.json`](schema.json) | plain description of every field |
@@ -33,20 +33,20 @@ file, so it needs no internet.
 
 | # | Category | Sources | Subcategories |
 |---|---|---|---|
-| 1 | [General Job Boards](INDEX.md#general-job-boards) | 356 | Global, Europe, Ukraine, Americas, Asia-Pacific |
-| 2 | [Development](INDEX.md#development) | 188 | Remote-first, Regional, Stack boards, Startups, Gamedev, AI & Data |
-| 3 | [Industry Niche](INDEX.md#industry-niche) | 67 | Diversity, Outdoor & Seasonal, Science & Space, Ecommerce, Property, Architecture & Engineering, Sports, Aviation |
-| 4 | [Ops & Logistics](INDEX.md#ops--logistics) | 37 | Construction, Skilled Trades, Logistics & Trade, Hospitality, Energy & Utilities |
-| 5 | [AI & Data](INDEX.md#ai--data) | 32 | AI & ML, Data & Analytics |
-| 6 | [Design & Creative](INDEX.md#design--creative) | 30 | UX & Product Design, Creative & Art |
-| 7 | [Education](INDEX.md#education) | 25 | Internships & Entry, Teaching, Higher Ed |
-| 8 | [Web3 & Crypto](INDEX.md#web3--crypto) | 24 | Job Boards, Dev & Engineering, DeFi & DAO, Freelance & Bounties |
+| 1 | [General Job Boards](INDEX.md#general-job-boards) | 332 | Global, Europe, Ukraine, Americas, Asia-Pacific |
+| 2 | [Development](INDEX.md#development) | 164 | Remote-first, Regional, Stack boards, Startups, Gamedev, AI & Data |
+| 3 | [Industry Niche](INDEX.md#industry-niche) | 60 | Diversity, Outdoor & Seasonal, Science & Space, Ecommerce, Property, Architecture & Engineering, Sports, Aviation |
+| 4 | [Ops & Logistics](INDEX.md#ops--logistics) | 33 | Construction, Skilled Trades, Logistics & Trade, Hospitality, Energy & Utilities |
+| 5 | [AI & Data](INDEX.md#ai--data) | 27 | AI & ML, Data & Analytics |
+| 6 | [Design & Creative](INDEX.md#design--creative) | 28 | UX & Product Design, Creative & Art |
+| 7 | [Education](INDEX.md#education) | 22 | Internships & Entry, Teaching, Higher Ed |
+| 8 | [Web3 & Crypto](INDEX.md#web3--crypto) | 21 | Job Boards, Dev & Engineering, DeFi & DAO, Freelance & Bounties |
 | 9 | [Healthcare](INDEX.md#healthcare) | 21 | Nursing, Pharma & Biotech |
-| 10 | [DevOps & Infra](INDEX.md#devops--infra) | 20 | Security, Cloud & Sysadmin, Salesforce |
-| 11 | [HR & Recruiting](INDEX.md#hr--recruiting) | 19 | Recruiting & Sourcing, People & HR Ops |
-| 12 | [Marketing & SEO](INDEX.md#marketing--seo) | 18 | Digital Marketing, SEO & Content, MarTech & RevOps |
-| 13 | [Sales & BD](INDEX.md#sales--bd) | 16 | SDR & Lead Gen, Closers & High-Ticket |
-| 14 | [Finance & Legal](INDEX.md#finance--legal) | 16 | Accounting & Trading, Legal |
+| 10 | [DevOps & Infra](INDEX.md#devops--infra) | 19 | Security, Cloud & Sysadmin, Salesforce |
+| 11 | [HR & Recruiting](INDEX.md#hr--recruiting) | 17 | Recruiting & Sourcing, People & HR Ops |
+| 12 | [Marketing & SEO](INDEX.md#marketing--seo) | 17 | Digital Marketing, SEO & Content, MarTech & RevOps |
+| 13 | [Sales & BD](INDEX.md#sales--bd) | 13 | SDR & Lead Gen, Closers & High-Ticket |
+| 14 | [Finance & Legal](INDEX.md#finance--legal) | 14 | Accounting & Trading, Legal |
 | 15 | [Government & NGO](INDEX.md#government--ngo) | 15 | Government, NGO & Non-Profit, Green & Sustainability |
 | 16 | [Content & Writing](INDEX.md#content--writing) | 8 | Writing & Media, YouTube & Video |
 | 17 | [Product & PM](INDEX.md#product--pm) | 4 | Product Management, PM Leadership & CTO, Product Community |
@@ -73,9 +73,9 @@ Shape:
 ```
 
 - Use `index.jsonl` if you want a flat list: one source per line, already joined
-  with category and subcategory names, plus display-only fields (`country`,
-  `region`, `remote`, `view_sub`).
-- Use `index.json` to get category/subcategory counts without scanning 900 lines.
+  with category and subcategory names, plus display-only fields (`countries`,
+  `regions`, `remote`, `subcategory`).
+- Use `index.json` to get category/subcategory counts without scanning 819 lines.
 - `schema.json` describes every field in plain words.
 - `data.json` is the source of truth and never changes when views are rebuilt.
 
@@ -89,32 +89,30 @@ python3 tools/build_views.py
 
 It reads `data.json`, writes `catalog.html`, `INDEX.md`, `mindmap.md`,
 `mindmap.html`, `index.json`, `index.jsonl`, `schema.json`, validates the result
-(all 900 URLs present, JSON parses, no personal data) and prints a summary.
+(all 819 URLs present, JSON parses, no personal data) and prints a summary.
 
 View-only enrichment does **not** touch `data.json`:
 
 - country added to display names where the source is tied to one country;
-- 37 sources that had no subcategory in the source got one, marked with `?` in
+- 33 sources that had no subcategory in the source got one, marked with `?` in
   the page and `(view)` in the index;
 - Product & PM and Support & CS got extra subcategories for readability;
-- "General Job Boards" is split by region in the page only.
 
-## Local app (optional)
+## Checks
 
-`app/api.py` is a small Flask app that serves `data.json` and the views:
+Python 3.10 or newer, standard library only:
 
 ```
-pip install flask
-python app/api.py            # http://127.0.0.1:5056
+python3 -m unittest discover -s tests   # data, build script, generated files
+python3 tools/check_links.py            # opens every link once, about a minute
 ```
-
-Environment: `JOB_CATALOG_HOST`, `JOB_CATALOG_PORT`.
 
 ## Notes
 
-- Adding a source: edit `data.json` (append to `items`), then rerun
-  `python3 tools/build_views.py`.
+- Adding a source: edit `data.json` (append to `items`), rerun
+  `python3 tools/build_views.py`, update the counts in this file, then run the tests.
+  A tag must be a known country, status or topic: see the lists in the build script.
 - `vendor/mermaid.min.js` is the only third-party file; it makes the mind map work
   offline. Mermaid is MIT licensed.
 - The catalog is a list of links. Availability of each site is not guaranteed;
-  a link check report is kept outside this repository.
+  use `tools/check_links.py` to find dead ones.

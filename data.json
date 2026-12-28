@@ -2733,14 +2733,6 @@
       "sub": "cloud"
     },
     {
-      "cat": "niche",
-      "id": "u1789743837672",
-      "name": "Travel Tech Essentialist Job Board",
-      "url": "https://travel-tech-essentialist-jobs.pallet.com/jobs",
-      "tags": [],
-      "sub": "outdoor"
-    },
-    {
       "cat": "dev",
       "id": "u1789743837673",
       "name": "VietnamDevs",
@@ -2767,16 +2759,6 @@
       "sub": "remote"
     },
     {
-      "cat": "finance",
-      "id": "u1789743837676",
-      "name": "Remote Accounting Careers",
-      "url": "https://remoteaccountingcareers.com/newsletter",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "accounting"
-    },
-    {
       "cat": "dev",
       "id": "u1789743837679",
       "name": "RemoteFR",
@@ -2796,14 +2778,6 @@
         "Remote"
       ],
       "sub": "nursing"
-    },
-    {
-      "cat": "ai",
-      "id": "u1789743837682",
-      "name": "Next AI Jobs",
-      "url": "https://nextaijobs.com/",
-      "tags": [],
-      "sub": "ml"
     },
     {
       "cat": "gov",
@@ -2946,22 +2920,6 @@
       "sub": "ap"
     },
     {
-      "cat": "general",
-      "id": "u1789743837705",
-      "name": "NinjaJobs",
-      "url": "https://ninjajobs.org/",
-      "tags": [],
-      "sub": "am"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837706",
-      "name": "Dorse",
-      "url": "https://dorse.io/",
-      "tags": [],
-      "sub": "global"
-    },
-    {
       "cat": "web3",
       "id": "u1789743837707",
       "name": "Crypto Jobs",
@@ -3003,14 +2961,6 @@
         "Remote"
       ],
       "sub": "data"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743837712",
-      "name": "Graphql Jobs",
-      "url": "https://graphql.jobs/r/remote",
-      "tags": [],
-      "sub": "stack"
     },
     {
       "cat": "dev",
@@ -3141,14 +3091,6 @@
       "sub": "trades"
     },
     {
-      "cat": "dev",
-      "id": "u1789743837729",
-      "name": "All The Code",
-      "url": "https://allthecode.co/jobs",
-      "tags": [],
-      "sub": "stack"
-    },
-    {
       "cat": "design",
       "id": "u1789743837730",
       "name": "DesignList Jobs",
@@ -3237,8 +3179,8 @@
     {
       "cat": "dev",
       "id": "u1789743837745",
-      "name": "JS Remotely",
-      "url": "https://jsremotely.com/",
+      "name": "JavaScript Jobs",
+      "url": "https://javascript.jobs/remote",
       "tags": [
         "Remote"
       ],
@@ -3307,17 +3249,6 @@
         "UK"
       ],
       "sub": "eu"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743837754",
-      "name": "Just Remote Tech Jobs",
-      "url": "https://www.justremotechjobs.com/",
-      "tags": [
-        "Switzerland",
-        "Remote"
-      ],
-      "sub": "regional"
     },
     {
       "cat": "general",
@@ -3488,14 +3419,6 @@
       "sub": "ml"
     },
     {
-      "cat": "web3",
-      "id": "u1789743837778",
-      "name": "Crypto Jobs",
-      "url": "https://www.cryptojobs.co/",
-      "tags": [],
-      "sub": "jobs"
-    },
-    {
       "cat": "ops",
       "id": "u1789743837779",
       "name": "OnBoard Jobs",
@@ -3560,16 +3483,6 @@
         "Germany"
       ],
       "sub": "eu"
-    },
-    {
-      "cat": "ai",
-      "id": "u1789743837789",
-      "name": "RemoteML",
-      "url": "https://remoteml.com/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "ml"
     },
     {
       "cat": "edu",
@@ -3663,8 +3576,8 @@
     {
       "cat": "web3",
       "id": "u1789743837803",
-      "name": "Blockew",
-      "url": "https://blockew.com/",
+      "name": "Workew Crypto Jobs",
+      "url": "https://workew.com/crypto-jobs/",
       "tags": [],
       "sub": "jobs"
     },
@@ -3741,16 +3654,6 @@
       "sub": "digital"
     },
     {
-      "cat": "ai",
-      "id": "u1789743837815",
-      "name": "Data Analyst Jobs",
-      "url": "https://dataanalystjobs.io/",
-      "tags": [
-        "UK"
-      ],
-      "sub": "data"
-    },
-    {
       "cat": "general",
       "id": "u1789743837816",
       "name": "Nomado24",
@@ -3759,16 +3662,6 @@
         "Germany"
       ],
       "sub": "eu"
-    },
-    {
-      "cat": "sales",
-      "id": "u1789743837817",
-      "name": "RemoteDash",
-      "url": "https://www.remotedash.io/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "sd"
     },
     {
       "cat": "general",
@@ -3945,14 +3838,6 @@
       "sub": "construction"
     },
     {
-      "cat": "dev",
-      "id": "u1789743837845",
-      "name": "AudJobs",
-      "url": "http://audjobs.net/",
-      "tags": [],
-      "sub": "regional"
-    },
-    {
       "cat": "general",
       "id": "u1789743837846",
       "name": "Online Jobs PH",
@@ -3967,14 +3852,6 @@
       "url": "https://www.cyberjobshub.com/",
       "tags": [],
       "sub": "sec"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837849",
-      "name": "Working Nomads",
-      "url": "https://www.workingnomads.co/",
-      "tags": [],
-      "sub": "global"
     },
     {
       "cat": "design",
@@ -4071,14 +3948,6 @@
       "sub": "startups"
     },
     {
-      "cat": "dev",
-      "id": "u1789743837878",
-      "name": "Android Jobs",
-      "url": "https://androidjobs.io/",
-      "tags": [],
-      "sub": "stack"
-    },
-    {
       "cat": "general",
       "id": "u1789743837879",
       "name": "DefenceJobs org",
@@ -4137,14 +4006,6 @@
       "sub": "digital"
     },
     {
-      "cat": "dev",
-      "id": "u1789743837888",
-      "name": "NoCapJobs",
-      "url": "https://www.nocapjobs.com/",
-      "tags": [],
-      "sub": "remote"
-    },
-    {
       "cat": "general",
       "id": "u1789743837889",
       "name": "Jobs Europe",
@@ -4167,14 +4028,6 @@
       "url": "https://www.topvacaturebank.nl/",
       "tags": [],
       "sub": "eu"
-    },
-    {
-      "cat": "ops",
-      "id": "u1789743837892",
-      "name": "PlumbingJobs",
-      "url": "https://plumbingjobs.com/",
-      "tags": [],
-      "sub": "trades"
     },
     {
       "cat": "general",
@@ -4211,7 +4064,7 @@
       "cat": "dev",
       "id": "u1789743837898",
       "name": "hackajob",
-      "url": "https://www.hackajob.co/jobs",
+      "url": "https://hackajob.com/jobs",
       "tags": [],
       "sub": "remote"
     },
@@ -4240,24 +4093,6 @@
       "sub": "global"
     },
     {
-      "cat": "general",
-      "id": "u1789743837902",
-      "name": "Jobs Europe",
-      "url": "https://www.jobseurope.io/",
-      "tags": [],
-      "sub": "eu"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837903",
-      "name": "Flexi Careers",
-      "url": "https://www.flexicareers.co.uk/",
-      "tags": [
-        "UK"
-      ],
-      "sub": "eu"
-    },
-    {
       "cat": "design",
       "id": "u1789743837904",
       "name": "Find Bacon",
@@ -4277,7 +4112,7 @@
       "cat": "ops",
       "id": "u1789743837906",
       "name": "Chef Jobs near me",
-      "url": "https://ChefJobsNear.me/",
+      "url": "https://chefjobsnearme.com/",
       "tags": [],
       "sub": "hospitality"
     },
@@ -4337,14 +4172,6 @@
       ]
     },
     {
-      "cat": "ops",
-      "id": "u1789743837918",
-      "name": "Power Crew",
-      "url": "https://powercrewus.com/",
-      "tags": [],
-      "sub": "trades"
-    },
-    {
       "cat": "med",
       "id": "u1789743837920",
       "name": "Scrubgigs",
@@ -4401,14 +4228,6 @@
       "url": "https://daomatch.xyz/",
       "tags": [],
       "sub": "defi"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837929",
-      "name": "ItaloJobs",
-      "url": "https://italojobs.com/",
-      "tags": [],
-      "sub": "eu"
     },
     {
       "cat": "dev",
@@ -4475,14 +4294,6 @@
       "sub": "stack"
     },
     {
-      "cat": "web3",
-      "id": "u1789743837941",
-      "name": "Web3 Internships",
-      "url": "https://www.web3internships.com/",
-      "tags": [],
-      "sub": "defi"
-    },
-    {
       "cat": "gov",
       "id": "u1789743837943",
       "name": "Tech Jobs for Good",
@@ -4521,14 +4332,6 @@
       "sub": "global"
     },
     {
-      "cat": "ai",
-      "id": "u1789743837948",
-      "name": "AI Job Network",
-      "url": "https://aijobnetwork.com/",
-      "tags": [],
-      "sub": "ml"
-    },
-    {
       "cat": "general",
       "id": "u1789743837949",
       "name": "So Cal Training Team Jobs",
@@ -4563,14 +4366,6 @@
     },
     {
       "cat": "general",
-      "id": "u1789743837953",
-      "name": "Stack Talent",
-      "url": "https://app.stack-talent.com/",
-      "tags": [],
-      "sub": "global"
-    },
-    {
-      "cat": "general",
       "id": "u1789743837954",
       "name": "EffizoJobs",
       "url": "https://www.effizojobs.com/",
@@ -4590,20 +4385,12 @@
     {
       "cat": "sales",
       "id": "u1789743837956",
-      "name": "Closerbase",
-      "url": "https://closerbase.com/",
+      "name": "Yeahbase",
+      "url": "https://yeahbase.com/",
       "tags": [
         "Switzerland"
       ],
       "sub": "closers"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837957",
-      "name": "JobPlots",
-      "url": "https://jobplots.com/",
-      "tags": [],
-      "sub": "global"
     },
     {
       "cat": "dev",
@@ -4648,14 +4435,6 @@
       "sub": "startups"
     },
     {
-      "cat": "hr",
-      "id": "u1789743837963",
-      "name": "Pair with Care",
-      "url": "https://www.pairwithcare.com/jobs",
-      "tags": [],
-      "sub": "people"
-    },
-    {
       "cat": "general",
       "id": "u1789743837964",
       "name": "AptHire",
@@ -4694,14 +4473,6 @@
       "url": "https://americanreindustrialization.com/jobs",
       "tags": [],
       "sub": "construction"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837969",
-      "name": "Bravo Hired",
-      "url": "https://www.bravohired.com/",
-      "tags": [],
-      "sub": "global"
     },
     {
       "cat": "general",
@@ -4755,16 +4526,6 @@
       "sub": "regional"
     },
     {
-      "cat": "design",
-      "id": "u1789743837977",
-      "name": "Global Talent Space",
-      "url": "https://globaltalentspace.com/",
-      "tags": [
-        "Canada"
-      ],
-      "sub": "creative"
-    },
-    {
       "cat": "web3",
       "id": "u1789743837978",
       "name": "DeFi Jobs",
@@ -4796,18 +4557,6 @@
       "url": "https://www.behance.net/joblist",
       "tags": [],
       "sub": "creative"
-    },
-    {
-      "cat": "niche",
-      "id": "u1789743837983",
-      "name": "Seek Shake",
-      "url": "https://seekshake.com/english-jobs",
-      "tags": [
-        "Portugal",
-        "Spain",
-        "Belgium"
-      ],
-      "sub": "outdoor"
     },
     {
       "cat": "dev",
@@ -4885,14 +4634,6 @@
     },
     {
       "cat": "dev",
-      "id": "u1789743837993",
-      "name": "Codemap",
-      "url": "https://codemap.io/",
-      "tags": [],
-      "sub": "stack"
-    },
-    {
-      "cat": "dev",
       "id": "u1789743837994",
       "name": "Golangprojects",
       "url": "https://www.golangprojects.com/golang-remote-jobs.html",
@@ -4918,22 +4659,6 @@
         "Australia"
       ],
       "sub": "ap"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837997",
-      "name": "Pangian",
-      "url": "https://pangian.com/job-travel-remote",
-      "tags": [],
-      "sub": "global"
-    },
-    {
-      "cat": "niche",
-      "id": "u1789743837998",
-      "name": "Pilot Jobs Today",
-      "url": "https://www.pilotjobs.today/",
-      "tags": [],
-      "sub": "aviation"
     },
     {
       "cat": "dev",
@@ -5073,7 +4798,7 @@
       "cat": "general",
       "id": "u1789743838021",
       "name": "JobVacancyResult",
-      "url": "https://www.jobvacancyresult.com/jobs-in-delhi",
+      "url": "https://www.jobvacancyresult.com/",
       "tags": [],
       "sub": "ap"
     },
@@ -5102,14 +4827,6 @@
       "url": "https://creatoreconomyjobs.co/",
       "tags": [],
       "sub": "creative"
-    },
-    {
-      "cat": "market",
-      "id": "u1789743838028",
-      "name": "Paid Media Jobs",
-      "url": "https://paidmediajobs.com/",
-      "tags": [],
-      "sub": "martech"
     },
     {
       "cat": "design",
@@ -5152,17 +4869,6 @@
       "name": "Roc Search",
       "url": "https://www.roc-search.com/job-search",
       "tags": [],
-      "sub": "am"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838038",
-      "name": "Remote Jobs Feed",
-      "url": "https://remotejobsfeed.com/",
-      "tags": [
-        "Canada",
-        "Remote"
-      ],
       "sub": "am"
     },
     {
@@ -5242,22 +4948,6 @@
       "sub": "eu"
     },
     {
-      "cat": "dev",
-      "id": "u1789743838052",
-      "name": "ITJobs",
-      "url": "https://ITJobs.net/",
-      "tags": [],
-      "sub": "regional"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838054",
-      "name": "Latin Talent",
-      "url": "https://latintalent.io/jobs",
-      "tags": [],
-      "sub": "ap"
-    },
-    {
       "cat": "sales",
       "id": "u1789743838055",
       "name": "SalesGoat",
@@ -5287,16 +4977,6 @@
       "name": "Open Doors",
       "url": "https://www.opendoorscareers.com/",
       "tags": [],
-      "sub": "global"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838060",
-      "name": "Remote Weekly",
-      "url": "https://remoteweekly.ai/portal/trending/this-month",
-      "tags": [
-        "Remote"
-      ],
       "sub": "global"
     },
     {
@@ -5342,14 +5022,6 @@
       "url": "https://youtubejobs.io/",
       "tags": [],
       "sub": "video"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838072",
-      "name": "NoCommute Jobs",
-      "url": "https://www.nocommutejob.com/",
-      "tags": [],
-      "sub": "global"
     },
     {
       "cat": "dev",
@@ -5438,14 +5110,6 @@
       "sub": "property"
     },
     {
-      "cat": "general",
-      "id": "u1789743838084",
-      "name": "Zortd",
-      "url": "https://www.zortd.com/",
-      "tags": [],
-      "sub": "eu"
-    },
-    {
       "cat": "dev",
       "id": "u1789743838085",
       "name": "ITJobs",
@@ -5466,8 +5130,8 @@
     {
       "cat": "devops",
       "id": "u1789743838087",
-      "name": "Cyber Security Jobs",
-      "url": "https://cybersecjobs.io/",
+      "name": "Cyberlist",
+      "url": "https://cyberlist.co/",
       "tags": [],
       "sub": "sec"
     },
@@ -5530,14 +5194,6 @@
       "url": "https://www.higheredjobline.com/",
       "tags": [],
       "sub": "highered"
-    },
-    {
-      "cat": "sales",
-      "id": "u1789743838098",
-      "name": "From100k",
-      "url": "https://from100k.com/",
-      "tags": [],
-      "sub": "closers"
     },
     {
       "cat": "general",
@@ -5614,14 +5270,6 @@
       "sub": "writing"
     },
     {
-      "cat": "dev",
-      "id": "u1789743838108",
-      "name": "Nerd Werk",
-      "url": "https://nerdwerk.io/",
-      "tags": [],
-      "sub": "remote"
-    },
-    {
       "cat": "general",
       "id": "u1789743838109",
       "name": "Naija Jobs",
@@ -5661,14 +5309,6 @@
       "url": "https://grabjobs.co/",
       "tags": [],
       "sub": "ap"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838114",
-      "name": "OpenMerit",
-      "url": "https://openmerit.co/",
-      "tags": [],
-      "sub": "am"
     },
     {
       "cat": "market",
@@ -5733,38 +5373,12 @@
       "sub": "am"
     },
     {
-      "cat": "dev",
-      "id": "u1789743838123",
-      "name": "Dotnetremotely",
-      "url": "https://dotnetremotely.com/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "stack"
-    },
-    {
-      "cat": "ops",
-      "id": "u1789743838124",
-      "name": "Serving Jobs near me",
-      "url": "https://servingjobsnear.me/",
-      "tags": [],
-      "sub": "hospitality"
-    },
-    {
       "cat": "design",
       "id": "u1789743838125",
       "name": "Designjobs Careers",
       "url": "http://designjobs.careers/",
       "tags": [],
       "sub": "ux"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838126",
-      "name": "Angel",
-      "url": "https://angel.co/",
-      "tags": [],
-      "sub": "startups"
     },
     {
       "cat": "devops",
@@ -5813,14 +5427,6 @@
       "sub": "digital"
     },
     {
-      "cat": "dev",
-      "id": "u1789743838133",
-      "name": "Zobjobs",
-      "url": "https://zobjobs.com/en-us",
-      "tags": [],
-      "sub": "regional"
-    },
-    {
       "cat": "niche",
       "id": "u1789743838134",
       "name": "My Cruise Job",
@@ -5864,14 +5470,6 @@
       "url": "https://bestwriting.com/",
       "tags": [],
       "sub": "writing"
-    },
-    {
-      "cat": "niche",
-      "id": "u1789743838143",
-      "name": "Black Tech Jobs",
-      "url": "https://www.blacktechjobs.com/",
-      "tags": [],
-      "sub": "diversity"
     },
     {
       "cat": "general",
@@ -5938,14 +5536,6 @@
       "sub": "remote"
     },
     {
-      "cat": "web3",
-      "id": "u1789743838155",
-      "name": "LaborX",
-      "url": "https://laborx.com/jobs",
-      "tags": [],
-      "sub": "freelance"
-    },
-    {
       "cat": "finance",
       "id": "u1789743838158",
       "name": "Work in law",
@@ -5954,14 +5544,6 @@
         "Switzerland"
       ],
       "sub": "legal"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838161",
-      "name": "Get Backend Jobs",
-      "url": "https://getbackendjobs.com/",
-      "tags": [],
-      "sub": "stack"
     },
     {
       "cat": "med",
@@ -5979,14 +5561,6 @@
       "tags": [
         "Remote"
       ],
-      "sub": "remote"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838166",
-      "name": "Rocket Crew",
-      "url": "https://rocketcrew.space/",
-      "tags": [],
       "sub": "remote"
     },
     {
@@ -6011,7 +5585,7 @@
       "cat": "general",
       "id": "u1789743838169",
       "name": "Gabless search group",
-      "url": "https://www.gablessearch.com/jobs",
+      "url": "https://gablessearch.com/",
       "tags": [],
       "sub": "am"
     },
@@ -6032,21 +5606,6 @@
       "url": "https://www.weworkwith-ai.com/",
       "tags": [],
       "sub": "ml"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838172",
-      "name": "React JS Developer Jobs",
-      "url": "https://reactjsdeveloperjobs.com/",
-      "tags": [],
-      "sub": "stack"
-    },
-    {
-      "cat": "edu",
-      "id": "u1789743838173",
-      "name": "Beginner IT Jobs",
-      "url": "https://www.beginneritjobs.com/",
-      "tags": []
     },
     {
       "cat": "dev",
@@ -6075,8 +5634,8 @@
     {
       "cat": "dev",
       "id": "u1789743838178",
-      "name": "GIGS TECH",
-      "url": "https://gigs.tech/",
+      "name": "Gigschat",
+      "url": "https://gigschat.com/",
       "tags": [],
       "sub": "remote"
     },
@@ -6118,14 +5677,6 @@
     },
     {
       "cat": "dev",
-      "id": "u1789743838184",
-      "name": "Jobmote",
-      "url": "https://beta.jobmote.com/",
-      "tags": [],
-      "sub": "remote"
-    },
-    {
-      "cat": "dev",
       "id": "u1789743838185",
       "name": "Leftronic",
       "url": "https://leftronic.com/",
@@ -6149,13 +5700,6 @@
         "Australia"
       ],
       "sub": "outdoor"
-    },
-    {
-      "cat": "finance",
-      "id": "u1789743838189",
-      "name": "ESG Investing Jobs",
-      "url": "https://esginvestingjobs.com/",
-      "tags": []
     },
     {
       "cat": "general",
@@ -6354,14 +5898,6 @@
       "tags": []
     },
     {
-      "cat": "hr",
-      "id": "u1789743838218",
-      "name": "ManagerTrack",
-      "url": "https://www.managertrack.com/",
-      "tags": [],
-      "sub": "people"
-    },
-    {
       "cat": "niche",
       "id": "u1789743838219",
       "name": "WomensJobline",
@@ -6449,7 +5985,7 @@
       "cat": "general",
       "id": "u1789743838228",
       "name": "Omni Jobs",
-      "url": "https://omnijobs.co/",
+      "url": "https://omnijobs.io/en",
       "tags": [],
       "sub": "global"
     },
@@ -6504,14 +6040,6 @@
       "url": "https://wantapply.com/",
       "tags": [],
       "sub": "am"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838236",
-      "name": "JobJob",
-      "url": "https://th.jobjob.io/",
-      "tags": [],
-      "sub": "ap"
     },
     {
       "cat": "general",
@@ -6711,16 +6239,6 @@
       "sub": "seoc"
     },
     {
-      "cat": "niche",
-      "id": "u1789743838269",
-      "name": "Ecommerce Jobs",
-      "url": "https://ecommercejobs.uk/",
-      "tags": [
-        "UK"
-      ],
-      "sub": "ecommerce"
-    },
-    {
       "cat": "general",
       "id": "u1789743838270",
       "name": "ELEDUCK",
@@ -6756,14 +6274,6 @@
       "tags": [
         "Remote"
       ],
-      "sub": "global"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838274",
-      "name": "Work Outside Office",
-      "url": "https://workoutsideoffice.com/",
-      "tags": [],
       "sub": "global"
     },
     {
@@ -6806,14 +6316,6 @@
       "sub": "remote"
     },
     {
-      "cat": "ai",
-      "id": "u1789743838279",
-      "name": "Data Placement",
-      "url": "https://www.dataplacement.com/",
-      "tags": [],
-      "sub": "data"
-    },
-    {
       "cat": "hr",
       "id": "u1789743838281",
       "name": "HR Jobs Remote",
@@ -6838,22 +6340,6 @@
       "url": "https://deployaijobs.com/",
       "tags": [],
       "sub": "data"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838285",
-      "name": "Futureshaper",
-      "url": "https://futureshaper.com/",
-      "tags": [],
-      "sub": "remote"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838286",
-      "name": "Happy Techies",
-      "url": "https://happytechies.com/",
-      "tags": [],
-      "sub": "startups"
     },
     {
       "cat": "niche",
@@ -6981,23 +6467,6 @@
       "sub": "ux"
     },
     {
-      "cat": "edu",
-      "id": "u1789743838310",
-      "name": "GetSportJobs",
-      "url": "https://www.getsportjobs.com/",
-      "tags": [
-        "Brazil"
-      ]
-    },
-    {
-      "cat": "design",
-      "id": "u1789743838311",
-      "name": "UI/UX Designer Jobs",
-      "url": "https://uiuxdesignerjobs.com/",
-      "tags": [],
-      "sub": "ux"
-    },
-    {
       "cat": "market",
       "id": "u1789743838313",
       "name": "AiMarketingJobs",
@@ -7017,7 +6486,7 @@
       "cat": "general",
       "id": "u1789743838315",
       "name": "baito",
-      "url": "https://getbaito.de/",
+      "url": "https://www.getbaito.com/",
       "tags": [
         "Germany"
       ],
@@ -7047,18 +6516,10 @@
       "cat": "dev",
       "id": "u1789743838318",
       "name": "DevITJobsUS",
-      "url": "https://devitjobs.us/",
+      "url": "https://devitjobs.com/",
       "tags": [
         "USA"
       ],
-      "sub": "regional"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838319",
-      "name": "Find Contract Jobs",
-      "url": "https://www.findcontractjobs.com/",
-      "tags": [],
       "sub": "regional"
     },
     {
@@ -7088,14 +6549,6 @@
       "sub": "data"
     },
     {
-      "cat": "edu",
-      "id": "u1789743838323",
-      "name": "InternshipsAI",
-      "url": "https://internshipsai.com/",
-      "tags": [],
-      "sub": "internships"
-    },
-    {
       "cat": "sales",
       "id": "u1789743838324",
       "name": "RemoteLeads",
@@ -7116,8 +6569,8 @@
     {
       "cat": "general",
       "id": "u1789743838326",
-      "name": "EmploymentJapan",
-      "url": "https://www.employmentjapan.com/",
+      "name": "EJable",
+      "url": "https://www.ejable.com/",
       "tags": [
         "Japan"
       ],
@@ -7126,8 +6579,8 @@
     {
       "cat": "hr",
       "id": "u1789743838327",
-      "name": "Hubstaff Talen",
-      "url": "https://talent.hubstaff.com/search/jobs",
+      "name": "Hubstaff Talent",
+      "url": "https://hubstafftalent.net/search/jobs",
       "tags": [],
       "sub": "people"
     },
@@ -7211,16 +6664,6 @@
       "sub": "regional"
     },
     {
-      "cat": "sales",
-      "id": "u1789743838337",
-      "name": "RemoteQuota",
-      "url": "https://www.remotequota.com/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "closers"
-    },
-    {
       "cat": "design",
       "id": "u1789743838338",
       "name": "Branding Jobs",
@@ -7297,14 +6740,6 @@
       "sub": "energy"
     },
     {
-      "cat": "dev",
-      "id": "u1789743838349",
-      "name": "Agentic Engineering Jobs",
-      "url": "https://agentic-engineering-jobs.com/",
-      "tags": [],
-      "sub": "aidata"
-    },
-    {
       "cat": "med",
       "id": "u1789743838351",
       "name": "WorkInHosp",
@@ -7350,7 +6785,7 @@
       "cat": "niche",
       "id": "u1789743838368",
       "name": "Diversify Tech",
-      "url": "https://www.diversifytech.co/job-board",
+      "url": "https://www.diversifytech.com/job-board",
       "tags": [],
       "sub": "diversity"
     },
@@ -7385,14 +6820,6 @@
       "url": "https://www.higheredjobs.com/search/remote.cfm",
       "tags": [],
       "sub": "highered"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743838381",
-      "name": "Celerative",
-      "url": "https://www.celerative.com/for-experts",
-      "tags": [],
-      "sub": "startups"
     },
     {
       "cat": "finance",
@@ -7519,16 +6946,6 @@
       "url": "https://www.family-office-jobs.com/",
       "tags": [],
       "sub": "accounting"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838399",
-      "name": "Remote Part-Time Jobs",
-      "url": "https://jobsparttimeremote.com/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "global"
     },
     {
       "cat": "sales",
@@ -7669,14 +7086,6 @@
       "url": "https://creatorslist.com/",
       "tags": [],
       "sub": "creative"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838422",
-      "name": "Froog",
-      "url": "https://froog.co/",
-      "tags": [],
-      "sub": "am"
     },
     {
       "cat": "dev",
@@ -7880,26 +7289,6 @@
       "sub": "recruiting"
     },
     {
-      "cat": "general",
-      "id": "u1789743837877",
-      "name": "Remote Work Junkie Jobs",
-      "url": "https://jobs.remoteworkjunkie.com/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "global"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743837880",
-      "name": "RemoteJobHuntBuddy",
-      "url": "https://remotejobhuntbuddy.com/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "global"
-    },
-    {
       "cat": "edu",
       "id": "u1789743837885",
       "name": "DiversityInHigherEducation",
@@ -7923,16 +7312,6 @@
       "name": "JsJobbs",
       "url": "https://jsjobbs.com/",
       "tags": [],
-      "sub": "stack"
-    },
-    {
-      "cat": "dev",
-      "id": "u1789743837919",
-      "name": "Front End Remote Jobs",
-      "url": "https://frontendremotejobs.com/",
-      "tags": [
-        "Remote"
-      ],
       "sub": "stack"
     },
     {
@@ -7996,39 +7375,11 @@
     },
     {
       "cat": "dev",
-      "id": "u1789743838053",
-      "name": "All PHP",
-      "url": "https://allphp.com/",
-      "tags": [],
-      "sub": "stack"
-    },
-    {
-      "cat": "dev",
       "id": "u1789743838117",
       "name": "Django Jobs",
       "url": "https://djangojob.com/",
       "tags": [],
       "sub": "stack"
-    },
-    {
-      "cat": "ops",
-      "id": "u1789743838135",
-      "name": "Warehouse Jobs UK",
-      "url": "https://warehousejobs.co.uk/",
-      "tags": [
-        "UK"
-      ],
-      "sub": "logistics"
-    },
-    {
-      "cat": "niche",
-      "id": "u1789743838137",
-      "name": "Drone Pilot Jobs",
-      "url": "https://dronepilotjobs.co.uk/",
-      "tags": [
-        "UK"
-      ],
-      "sub": "aviation"
     },
     {
       "cat": "niche",
@@ -8067,14 +7418,6 @@
         "Remote"
       ],
       "sub": "recruiting"
-    },
-    {
-      "cat": "general",
-      "id": "u1789743838244",
-      "name": "OnlineJobs PH",
-      "url": "https://onlinejobsph.com/",
-      "tags": [],
-      "sub": "ap"
     },
     {
       "cat": "support",
@@ -8141,13 +7484,6 @@
         "Spain"
       ],
       "sub": "recruiting"
-    },
-    {
-      "cat": "devops",
-      "id": "u1789743838345",
-      "name": "Indie Hackers",
-      "url": "https://www.indiehackers.com/jobs",
-      "tags": []
     },
     {
       "cat": "finance",
@@ -8340,16 +7676,6 @@
     },
     {
       "cat": "general",
-      "id": "u2026102807",
-      "name": "Remote Hunt",
-      "url": "https://remotehunt.com/",
-      "tags": [
-        "Remote"
-      ],
-      "sub": "global"
-    },
-    {
-      "cat": "general",
       "id": "u2026102808",
       "name": "FlexHired",
       "url": "https://flexhired.com/",
@@ -8402,16 +7728,6 @@
       "sub": "regional"
     },
     {
-      "cat": "dev",
-      "id": "u2026102813",
-      "name": "PeopleWhoCode",
-      "url": "https://peoplewhocode.io/",
-      "tags": [
-        "India"
-      ],
-      "sub": "regional"
-    },
-    {
       "cat": "devops",
       "id": "u2026102814",
       "name": "DevOps Remotely",
@@ -8453,17 +7769,6 @@
         "ESG"
       ],
       "sub": "green"
-    },
-    {
-      "cat": "niche",
-      "id": "u2026102818",
-      "name": "Quantity Surveyor Jobs UK",
-      "url": "https://quantitysurveyorjobs.uk/",
-      "tags": [
-        "UK",
-        "Construction"
-      ],
-      "sub": "engineering"
     },
     {
       "cat": "edu",

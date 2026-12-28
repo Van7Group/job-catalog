@@ -1,8 +1,8 @@
 # CLAUDE.md — repository guide
 
 ## What this repo is
-A public catalog of 900 job-search sources in 18 categories, for humans and for
-AI agents. There is no application code to run except an optional local Flask app.
+A public catalog of 819 job-search sources in 18 categories, for humans and for
+AI agents. There is no application to run: a build script, tests and static files.
 
 ## Source of truth
 - `data.json` — the catalog. Keys: `cats` (id, name, color, subs) and `items`
@@ -34,15 +34,17 @@ JSON parses, all source URLs are present, no personal data patterns.
 ## View-only enrichment
 Generated files add display fields; `data.json` stays untouched:
 - country added to display names where a source belongs to one country;
-- 37 sources without a subcategory got one (marked `?` in the page, `(view)` in the index);
+- 33 sources without a subcategory got one (marked `?` in the page, `(view)` in the index);
 - extra subcategories for Product & PM and Support & CS;
-- "General Job Boards" split by region in `catalog.html` only.
 
 ## Rules for changes
 - Keep `data.json` byte-identical unless the task is to edit the catalog itself.
 - Never commit secrets, tokens, private keys, `.env` files or personal data —
   the repo is public.
 - Do not commit backups (`.bak`), archives, staging folders or `_work/`.
+- Run `python3 -m unittest discover -s tests` before every commit.
+- `python3 tools/check_links.py` finds dead and hijacked links; open a link in a browser
+  before removing it.
 - If you add a source: edit `data.json`, rerun `tools/build_views.py`, commit
   `data.json` plus regenerated files together.
 - One commit per logical change; do not force-push; do not rewrite history.

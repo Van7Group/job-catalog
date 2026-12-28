@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import build_views as bv  # noqa: E402
+import check_links as cl  # noqa: E402
 
 DATA = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
 ITEMS = DATA["items"]
@@ -120,6 +121,19 @@ class GeneratedFilesTests(unittest.TestCase):
     def test_readme_names_real_fields(self):
         for field in re.findall(r"`([a-z_]+)`", self.readme.split("Use `index.jsonl`")[1].split("- Use")[0]):
             self.assertIn(field, self.lines[0])
+
+
+class LinkCheckTests(unittest.TestCase):
+    def test_gambling_redirect_is_hijacked(self):
+        self.assertEqual(cl.classify("https://a.com/", "https://b.org/", "<title>Best Casino Online</title>"), "hijacked")
+
+    def test_betting_industry_job_board_is_fine(self):
+        self.assertEqual(cl.classify("https://a.com/", "https://a.com/", "<title>Sports Betting Jobs</title>"), "ok")
+
+    def test_parked_moved_and_ok(self):
+        self.assertEqual(cl.classify("https://a.com/", "https://a.com/", 'window.location.href="/lander"'), "parked")
+        self.assertEqual(cl.classify("https://a.com/", "https://b.com/", "<title>Jobs</title>"), "moved")
+        self.assertEqual(cl.classify("https://a.com/x", "https://www.a.com/", "<title>Jobs</title>"), "ok")
 
 
 if __name__ == "__main__":

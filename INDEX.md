@@ -1,35 +1,35 @@
 # Job Catalog — readable index
 
-900 sources in 18 categories. Generated 2026-12-28 17:27 UTC from `data.json` (sha256 `2ae52341c3eab25b…`).
+819 sources in 18 categories. Generated 2026-12-28 17:32 UTC from `data.json` (sha256 `449f57c09f710eb3…`).
 
 `data.json` itself is not changed. Country in names, filled subcategories and the `(view)` note are display-only. `(view)` means the subcategory was added in this index because the data file has none.
 
 ## Contents
 
-- [Development](#development) — 188
-- [AI & Data](#ai--data) — 32
-- [DevOps & Infra](#devops--infra) — 20
-- [Design & Creative](#design--creative) — 30
+- [Development](#development) — 164
+- [AI & Data](#ai--data) — 27
+- [DevOps & Infra](#devops--infra) — 19
+- [Design & Creative](#design--creative) — 28
 - [Product & PM](#product--pm) — 4
-- [Marketing & SEO](#marketing--seo) — 18
-- [Sales & BD](#sales--bd) — 16
+- [Marketing & SEO](#marketing--seo) — 17
+- [Sales & BD](#sales--bd) — 13
 - [Support & CS](#support--cs) — 4
-- [Ops & Logistics](#ops--logistics) — 37
-- [Finance & Legal](#finance--legal) — 16
-- [Web3 & Crypto](#web3--crypto) — 24
-- [HR & Recruiting](#hr--recruiting) — 19
+- [Ops & Logistics](#ops--logistics) — 33
+- [Finance & Legal](#finance--legal) — 14
+- [Web3 & Crypto](#web3--crypto) — 21
+- [HR & Recruiting](#hr--recruiting) — 17
 - [Content & Writing](#content--writing) — 8
 - [Healthcare](#healthcare) — 21
-- [Education](#education) — 25
+- [Education](#education) — 22
 - [Government & NGO](#government--ngo) — 15
-- [Industry Niche](#industry-niche) — 67
-- [General Job Boards](#general-job-boards) — 356
+- [Industry Niche](#industry-niche) — 60
+- [General Job Boards](#general-job-boards) — 332
 
 ## Development
 
-188 sources in this category.
+164 sources in this category.
 
-### Remote-first — 37
+### Remote-first — 32
 
 - [Arc](<https://arc.dev/remote-jobs>)
 - [AuthenticJobs](<https://authenticjobs.com/>)
@@ -45,15 +45,11 @@
 - [FinJobs](<https://finjobs.net/>)
 - [Flowroles](<https://www.flowroles.com/>)
 - [Found Dev](<https://www.found.dev/>)
-- [Futureshaper](<https://futureshaper.com/>)
 - [Gigged Ai](<https://app.gigged.ai/find-a-gig>)
-- [GIGS TECH](<https://gigs.tech/>)
-- [hackajob](<https://www.hackajob.co/jobs>)
-- [Jobmote](<https://beta.jobmote.com/>)
+- [Gigschat](<https://gigschat.com/>)
+- [hackajob](<https://hackajob.com/jobs>)
 - [LandingJobs](<https://landing.jobs/>) — EU
 - [Levels fyi Jobs](<https://www.levels.fyi/jobs?jobId=99441083848499910%3Fref%3Djobboardsearch.com>)
-- [Nerd Werk](<https://nerdwerk.io/>)
-- [NoCapJobs](<https://www.nocapjobs.com/>)
 - [Quality Assurance Jobs](<https://www.qajobs.co/>)
 - [Remote Developer Jobs](<https://www.remote-developer-jobs.com/>) — Remote
 - [Remote Index](<https://remoteindex.co/>) — Remote
@@ -62,18 +58,16 @@
 - [Remoteio](<https://www.remote.io/>) — Remote
 - [Remoters](<https://remoters.net/jobs>) — Remote
 - [RemoteYeah](<https://remoteyeah.com/>) — Remote
-- [Rocket Crew](<https://rocketcrew.space/>)
 - [Smashing Magazine Jobs](<https://jobs.smashingmagazine.com/jobs>)
 - [The SAAS Jobs (Australia +5)](<https://www.thesaasjobs.com/>) — Australia, Germany, USA, UK, Canada, Spain
 - [Turing](<https://work.turing.com/jobs>)
 - [Workable](<https://jobs.workable.com/>)
 - [WorksHub](<https://www.works-hub.com/jobs>)
 
-### Regional — 61
+### Regional — 55
 
 - [4programmers (Poland)](<https://4programmers.net/>) — Poland
 - [Arbeitnow](<https://www.arbeitnow.com/>)
-- [AudJobs](<http://audjobs.net/>)
 - [BeDevs (Belgium)](<https://www.bedevs.be/>) — Belgium
 - [Brenxor](<https://brenxor.com/>)
 - [Buldogjob (Poland)](<https://bulldogjob.pl/>) — Poland
@@ -86,11 +80,10 @@
 - [DevItJobs (Germany)](<https://germantechjobs.de/en>) — Germany
 - [DevItJobs (Netherlands)](<https://devitjobs.nl/en>) — Netherlands
 - [DevItJobs (United Kingdom)](<https://devitjobs.uk/>) — UK
-- [DevITJobsUS (United States)](<https://devitjobs.us/>) — USA
+- [DevITJobsUS (United States)](<https://devitjobs.com/>) — USA
 - [DevJob (Romania)](<https://devjob.ro/>) — Romania
 - [Euro Top Tech](<https://www.eurotoptech.com/jobs>) — EU
 - [EuroTechJobs](<https://www.eurotechjobs.com/>) — EU
-- [Find Contract Jobs](<https://www.findcontractjobs.com/>)
 - [Free Work](<https://www.free-work.com/en-gb/tech-it/jobs>) — EU
 - [Geek Ladder](<https://www.geekladder.com/>)
 - [Geek Work](<https://www.geekwire.com/jobs>)
@@ -101,7 +94,6 @@
 - [IT jobs CA (Canada)](<https://www.itjobs.ca/en>) — Canada
 - [itjob au (Australia)](<https://www.itjob.au/>) — Australia
 - [ITJobPro](<https://itjobpro.com/>)
-- [ITJobs](<https://ITJobs.net/>)
 - [ITJobs (Portugal)](<https://www.itjobs.pt/emprego?lang=en_US>) — Portugal
 - [Japan Dev (Japan)](<https://japan-dev.com/>) — Japan
 - [Job Vector (Germany)](<https://www.jobvector.de/en/>) — Germany
@@ -109,7 +101,6 @@
 - [Jobs Golem (Germany)](<https://jobs.golem.de/>) — Germany
 - [Jobs Heise (Germany)](<https://jobs.heise.de/>) — Germany
 - [Jobs in IT (Belgium)](<https://jobsinit.be/>) — Belgium
-- [Just Remote Tech Jobs (Switzerland)](<https://www.justremotechjobs.com/>) — Switzerland, Remote
 - [JustJoin IT (Belgium)](<https://justjoin.it/>) — EU, Belgium
 - [kcdevs](<https://kcdevs.com/jobs>)
 - [Latam Developers (Canada)](<https://latamdevelopers.com/>) — Canada
@@ -119,7 +110,6 @@
 - [Nephy](<https://nephy.io/jobs>)
 - [Next Level Jobs EU (Belgium +3)](<https://nextleveljobs.eu/>) — EU, Belgium, UK, Switzerland, Spain
 - [Paul Roberts JP (Japan)](<https://paulroberts.jp/jobs>) — Japan
-- [PeopleWhoCode (India)](<https://peoplewhocode.io/>) — India
 - [Programathor (Brazil)](<https://programathor.com.br/>) — Brazil
 - [Remote Army](<https://remotearmy.io/>) — Remote
 - [RemoteFR (Belgium)](<https://remotefr.com/>) — Belgium, Remote
@@ -131,42 +121,33 @@
 - [Ticjob (Spain)](<https://ticjob.es/eng/>) — Spain
 - [TokyoDev (Japan)](<https://www.tokyodev.com/>) — Japan
 - [VietnamDevs (Vietnam)](<https://vietnamdevs.com/>) — Vietnam
-- [Zobjobs](<https://zobjobs.com/en-us>)
 
-### Stack boards — 52
+### Stack boards — 43
 
-- [All PHP](<https://allphp.com/>)
-- [All The Code](<https://allthecode.co/jobs>)
-- [Android Jobs](<https://androidjobs.io/>)
 - [androiddev careers](<https://androiddev.careers/>)
 - [Angular Jobs](<https://angularjobs.com/>)
 - [Arvello Jobs](<https://arvellojobs.com/>)
 - [Bolt Jobs](<https://www.boltjobs.com/jobs>)
 - [Built with Django](<https://builtwithdjango.com/jobs>)
 - [Clojurejobboard](<https://clojurejobboard.com/>)
-- [Codemap](<https://codemap.io/>)
 - [CreativeDevJobs](<https://www.creativedevjobs.com/>)
 - [DevJobsPro](<https://devjobspro.com/>)
 - [devtooljobs](<https://devtooljobs.com/>)
 - [Django Jobs](<https://djangojob.com/>)
 - [DjangoJobs](<https://djangojobs.net/jobs>)
-- [Dotnetremotely](<https://dotnetremotely.com/>) — Remote
 - [Drupal Jobs](<https://jobs.drupal.org/>)
 - [Embedded Jobs](<https://embedded.jobs/>)
 - [Findjobit](<https://findjobit.com/>)
-- [Front End Remote Jobs](<https://frontendremotejobs.com/>) — Remote
-- [Get Backend Jobs](<https://getbackendjobs.com/>)
 - [Golang Cafe](<https://golang.cafe/>)
 - [Golang Developer Jobs](<https://golangjob.xyz/>)
 - [Golangprojects](<https://www.golangprojects.com/golang-remote-jobs.html>)
-- [Graphql Jobs](<https://graphql.jobs/r/remote>)
 - [IFS-Jobs _(view)_](<https://www.ifs-jobs.com/>)
 - [iOS Dev Jobs](<https://iosdevjobs.com/>)
+- [JavaScript Jobs](<https://javascript.jobs/remote>) — Remote
 - [Jobs in Flutter](<https://jobsinflutter.com/>)
 - [Jobs in JS (China +5)](<https://jobsinjs.com/>) — China, Australia, Brazil, Belgium, Germany, Japan
 - [Jobs in Rust](<https://jobsinrust.com/>)
 - [Jobs WordPress](<https://jobs.wordpress.net/>) — WordPress
-- [JS Remotely](<https://jsremotely.com/>) — Remote
 - [JsJobbs](<https://jsjobbs.com/>)
 - [Larajobs](<https://larajobs.com/?via=300194>)
 - [NextCommit](<https://nextcommit.careers/>)
@@ -177,7 +158,6 @@
 - [Python Jobs HQ](<https://www.pythonjobshq.com/>)
 - [Python Works](<https://python.works-hub.com/jobs>)
 - [Qreer _(view)_](<https://www.qreer.com/>)
-- [React JS Developer Jobs](<https://reactjsdeveloperjobs.com/>)
 - [Remote Backend Jobs](<https://www.remotebackendjobs.com/>) — Remote
 - [Remote Frontend Jobs](<https://www.remotefrontendjobs.com/>) — Remote
 - [Ruby On Remote](<https://rubyonremote.com/>) — Remote
@@ -188,18 +168,15 @@
 - [VueJobs](<https://vuejobs.com/jobs>)
 - [WPNova](<https://wpnova.com/>)
 
-### Startups — 24
+### Startups — 21
 
-- [Angel](<https://angel.co/>)
 - [Berlin Startup Jobs (Germany)](<https://berlinstartupjobs.com/>) — Germany
-- [Celerative](<https://www.celerative.com/for-experts>)
 - [Company Brew (New Zealand)](<https://companybrew.com/>) — NZ
 - [Crossover](<https://www.crossover.com/jobs>)
 - [EU Startups Job Board](<https://www.eu-startups.com/startup-jobs/>) — EU
 - [F6S](<https://www.f6s.com/jobs>)
 - [Founding Engineers Jobs](<https://foundingengineersjobs.com/>)
 - [Get on BRD](<https://www.getonbrd.com/>)
-- [Happy Techies](<https://happytechies.com/>)
 - [Nextradar Jobs](<https://nextradar.dev/jobs>)
 - [Relocate](<https://relocate.me/>)
 - [Startup Jobs](<https://startup.jobs/>)
@@ -226,9 +203,8 @@
 - [Remote game jobs](<https://remotegamejobs.com/>) — Remote
 - [Work With Indies](<https://workwithindies.com/>)
 
-### AI & Data — 6
+### AI & Data — 5
 
-- [Agentic Engineering Jobs](<https://agentic-engineering-jobs.com/>)
 - [AIEngineerJobs.com (United States)](<https://aiengineerjobs.com/>) — USA
 - [Careers In Robotics](<https://careersinrobotics.com/>)
 - [Data Engineering Jobs](<https://dataengjobs.com/>)
@@ -238,11 +214,10 @@
 
 ## AI & Data
 
-32 sources in this category.
+27 sources in this category.
 
-### AI & ML — 18
+### AI & ML — 15
 
-- [AI Job Network](<https://aijobnetwork.com/>)
 - [AI jobs](<https://www.aijobs.com/>)
 - [AI Jobster](<https://aijobster.work/>)
 - [Ai-jobs _(view)_](<https://ai-jobs.net/>)
@@ -255,18 +230,14 @@
 - [Jobs in AI](<https://jobsinai.com/>) — AI
 - [MLjobs](<https://mljobs.io/>)
 - [MoAIJobs](<https://www.moaijobs.com/>)
-- [Next AI Jobs](<https://nextaijobs.com/>)
 - [Physical AI Jobs](<https://www.physicalai.jobs/>)
-- [RemoteML](<https://remoteml.com/>) — Remote
 - [SwissAIJob (Switzerland)](<https://swissaijob.ch/>) — Switzerland
 - [We Work With AI](<https://www.weworkwith-ai.com/>)
 
-### Data & Analytics — 14
+### Data & Analytics — 12
 
 - [Analytics Engineer Jobs](<https://www.analyticsengineerjobs.com/>)
-- [Data Analyst Jobs (United Kingdom)](<https://dataanalystjobs.io/>) — UK
 - [Data jobs list](<https://datajoblist.com/>)
-- [Data Placement](<https://www.dataplacement.com/>)
 - [DataAnalyst](<https://dataanalyst.com/>)
 - [DataYoshi](<https://datayoshi.com/>)
 - [Deploy AI Jobs](<https://deployaijobs.com/>)
@@ -281,24 +252,23 @@
 
 ## DevOps & Infra
 
-20 sources in this category.
+19 sources in this category.
 
 ### Security — 5
 
 - [AI Governance Jobs](<https://ai-governance-jobs.com/>)
 - [Cyber Jobs Hub](<https://www.cyberjobshub.com/>)
-- [Cyber Security Jobs](<https://cybersecjobs.io/>)
 - [Cyber Security Jobs](<https://www.cybersecurityjobsite.com/jobs>)
+- [Cyberlist](<https://cyberlist.co/>)
 - [infosec-jobs](<https://infosec-jobs.com/>)
 
-### Cloud & Sysadmin — 12
+### Cloud & Sysadmin — 11
 
 - [DevOps Jobs](<https://devopsjobs.io/>)
 - [DevOps Remotely](<https://devopsremotely.com/>) — Remote, DevOps
 - [DevOpsJobs](<https://devopsjobs.app/>)
 - [DevOpsJobs.com (United States)](<https://devopsjobs.com/>) — USA
 - [DevOpsProjectsHQ](<https://devopsprojectshq.com/>)
-- [Indie Hackers _(view)_](<https://www.indiehackers.com/jobs>)
 - [NoFluff Jobs (Poland) _(view)_](<https://nofluffjobs.com/pl>) — Poland
 - [RemoteJobs Cloud (Australia)](<https://www.remotejobs.cloud/>) — Australia, Remote
 - [SysadminJobs.com](<https://sysadminjobs.com/>)
@@ -315,9 +285,9 @@
 
 ## Design & Creative
 
-30 sources in this category.
+28 sources in this category.
 
-### UX & Product Design — 12
+### UX & Product Design — 11
 
 - [AI Native Builder](<https://www.ai-native-builder.com/>)
 - [CyOpsPath](<https://www.cyopspath.com/>)
@@ -328,11 +298,10 @@
 - [DesignRemotely (Australia +1)](<https://designremotely.co/>) — Australia, Germany, Remote
 - [NoCommute](<https://nocommute.substack.com/>)
 - [Semiconductor Design Jobs](<https://www.semidesignjobs.com/>)
-- [UI/UX Designer Jobs](<https://uiuxdesignerjobs.com/>)
 - [UIUXjobsboard](<https://uiuxjobsboard.com/>)
 - [UX Jobs Board](<https://www.uxjobsboard.com/>)
 
-### Creative & Art — 18
+### Creative & Art — 17
 
 - [animatedjobs (Belgium +4)](<https://animatedjobs.com/>) — Belgium, Germany, Portugal, Spain, Canada
 - [Behance](<https://www.behance.net/joblist>)
@@ -343,7 +312,6 @@
 - [Cultuurbaan](<https://cultuurbaan.nl/>)
 - [Dribbble](<https://dribbble.com/jobs>)
 - [Find Bacon](<https://findbacon.com/>)
-- [Global Talent Space (Canada)](<https://globaltalentspace.com/>) — Canada
 - [HYVE](<https://www.hyve.works/listings?listingType=job>)
 - [If you could](<https://www.ifyoucouldjobs.com/jobs>)
 - [Krop](<https://www.krop.com/creative-jobs>)
@@ -374,7 +342,7 @@
 
 ## Marketing & SEO
 
-18 sources in this category.
+17 sources in this category.
 
 ### Digital Marketing — 9
 
@@ -394,25 +362,23 @@
 - [Skillset](<https://skillset.co/>)
 - [Superpath](<https://jobs.superpath.co/>)
 
-### MarTech & RevOps — 6
+### MarTech & RevOps — 5
 
 - [AiMarketingJobs](<https://www.aimarketingjobs.com/>)
 - [EmailJobs](<https://www.emailjobs.io/>)
 - [MarTech Jobs](<https://martechjobs.io/>)
 - [MartechJobs](<https://www.martechjobs.com/>)
-- [Paid Media Jobs](<https://paidmediajobs.com/>)
 - [RevOps Careers](<https://revopscareers.com/>)
 
 
 ## Sales & BD
 
-16 sources in this category.
+13 sources in this category.
 
-### SDR & Lead Gen — 10
+### SDR & Lead Gen — 9
 
 - [GTMJobs _(view)_](<https://gtmjobs.xyz/>)
 - [PreSales Roles _(view)_](<https://presalesroles.com/>)
-- [RemoteDash](<https://www.remotedash.io/>) — Remote
 - [RemoteLeads](<https://remoteleads.io/>) — Remote
 - [Sales Trax](<https://salestrax.com/>)
 - [SalesDevJobs](<https://www.salesdevjobs.com/>)
@@ -421,14 +387,12 @@
 - [Tech Sales Jobs _(view)_](<https://techsalesjobs.org/>)
 - [Well Paid](<https://wellpaid.io/jobs>)
 
-### Closers & High-Ticket — 6
+### Closers & High-Ticket — 4
 
-- [Closerbase (Switzerland)](<https://closerbase.com/>) — Switzerland
-- [From100k](<https://from100k.com/>)
 - [Rare Roles](<https://www.rareroles.com/>)
 - [Remote Sales Jobs](<https://remote-sales-jobs.com/>) — Remote
 - [Remote100k](<https://remote100k.com/>) — Remote
-- [RemoteQuota](<https://www.remotequota.com/>) — Remote
+- [Yeahbase (Switzerland)](<https://yeahbase.com/>) — Switzerland
 
 
 ## Support & CS
@@ -451,7 +415,7 @@
 
 ## Ops & Logistics
 
-37 sources in this category.
+33 sources in this category.
 
 ### Construction — 8
 
@@ -464,7 +428,7 @@
 - [Montana Court Clerk Jobs](<https://montanacourtclerks.com/jobs>)
 - [RoadDogJobs (United States)](<https://www.roaddogjobs.com/>) — USA
 
-### Skilled Trades — 13
+### Skilled Trades — 11
 
 - [Best Electrician Jobs](<https://www.bestelectricianjobs.com/>)
 - [BlueCollarJobs](<https://bluecollarjobs.com/>)
@@ -476,27 +440,23 @@
 - [Onestop Plumbers](<https://www.onestopplumbers.com/>)
 - [Plumber Jobs USA](<https://www.plumberjobsusa.com/>)
 - [Plumbing Job Board](<https://www.plumbingjobs.org/>)
-- [PlumbingJobs](<https://plumbingjobs.com/>)
-- [Power Crew](<https://powercrewus.com/>)
 - [RoadTrades (United States)](<https://roadtrades.com/jobs>) — USA
 
-### Logistics & Trade — 6
+### Logistics & Trade — 5
 
 - [Gig Supply](<https://gig.supply/>)
 - [Global Trade Jobs](<https://www.globaltradejobs.com/>)
 - [OnBoard Jobs (United Kingdom)](<https://www.onboard-jobs.co.uk/>) — UK
 - [OptoJobs (United Kingdom)](<https://optojobs.co.uk/>) — UK
 - [SE Cargo Work](<https://www.secargowork.com/>)
-- [Warehouse Jobs UK (United Kingdom)](<https://warehousejobs.co.uk/>) — UK
 
-### Hospitality — 8
+### Hospitality — 7
 
 - [Bar Jobs Las Vegas](<https://www.barjobslasvegas.works/>)
 - [BreweryJobs](<https://breweryjobs.com/>)
-- [Chef Jobs near me](<https://ChefJobsNear.me/>)
+- [Chef Jobs near me](<https://chefjobsnearme.com/>)
 - [Homeless Hostel Jobs (United Kingdom)](<https://homelesshosteljobs.co.uk/>) — UK
 - [Restoteam (France)](<https://www.restoteam.fr/>) — France
-- [Serving Jobs near me](<https://servingjobsnear.me/>)
 - [Wine Jobs UK (United Kingdom)](<https://winejobs.uk/jobs>) — UK
 - [Zoos Hiring](<https://zooshiring.com/>)
 
@@ -508,19 +468,17 @@
 
 ## Finance & Legal
 
-16 sources in this category.
+14 sources in this category.
 
-### Accounting & Trading — 11
+### Accounting & Trading — 9
 
 - [Actuary List _(view)_](<https://www.actuarylist.com/>)
 - [Acturhire _(view)_](<https://www.acturhire.com/>)
 - [Amsterdam Trading Jobs](<https://www.amsterdamtradingjobs.com/>)
 - [Econ-Jobs _(view)_](<https://econ-jobs.com/>)
-- [ESG Investing Jobs _(view)_](<https://esginvestingjobs.com/>)
 - [Family Office Jobs](<https://www.family-office-jobs.com/>)
 - [Find Remote Accounting Jobs](<https://findremoteaccountingjobs.com/>) — Remote
 - [ProActuary Jobs _(view)_](<https://proactuary.com/>)
-- [Remote Accounting Careers](<https://remoteaccountingcareers.com/newsletter>) — Remote
 - [Venture Capital Careers _(view)_](<https://venturecapitalcareers.com/>)
 - [Wall Street Careers](<https://jobs.wallstreetcareers.com/jobs>)
 
@@ -535,21 +493,20 @@
 
 ## Web3 & Crypto
 
-24 sources in this category.
+21 sources in this category.
 
-### Job Boards — 11
+### Job Boards — 10
 
 - [Benture](<https://benture.io/>)
-- [Blockew](<https://blockew.com/>)
 - [Crypto Careers](<https://www.crypto-careers.com/>)
 - [Crypto Jobs](<https://crypto.jobs/>)
-- [Crypto Jobs](<https://www.cryptojobs.co/>)
 - [Crypto Jobs Daily](<https://cryptojobsdaily.com/>)
 - [Cryptocurrency Jobs](<https://cryptocurrencyjobs.co/>)
 - [CryptoJobsHub](<https://www.cryptojobshub.io/>)
 - [CryptoJobsList](<https://cryptojobslist.com/>)
 - [Hashtag Web3](<https://hashtagweb3.com/jobs>)
 - [Rejobs (Brazil +3)](<https://rejobs.org/>) — Brazil, Portugal, Spain, Canada
+- [Workew Crypto Jobs](<https://workew.com/crypto-jobs/>)
 
 ### Dev & Engineering — 8
 
@@ -562,21 +519,19 @@
 - [useWeb3 Jobs](<https://www.useweb3.xyz/jobs>)
 - [Web3 Jobs](<https://web3.career/>)
 
-### DeFi & DAO — 3
+### DeFi & DAO — 2
 
 - [DAOmatch](<https://daomatch.xyz/>)
 - [PredictionJobs](<https://predictionjobs.co/>)
-- [Web3 Internships](<https://www.web3internships.com/>)
 
-### Freelance & Bounties — 2
+### Freelance & Bounties — 1
 
 - [Ethlance](<https://ethlance.com/>)
-- [LaborX](<https://laborx.com/jobs>)
 
 
 ## HR & Recruiting
 
-19 sources in this category.
+17 sources in this category.
 
 ### Recruiting & Sourcing — 9
 
@@ -590,14 +545,12 @@
 - [Untalent](<https://untalent.org/jobs>)
 - [Who is hiring](<https://whoishiring.io/>)
 
-### People & HR Ops — 10
+### People & HR Ops — 8
 
 - [CompensationJobs](<https://compensationjobs.com/>)
 - [HR Jobs Remote](<https://www.hrjobsremote.com/>) — Remote
 - [HR Tech Job](<https://hrtechjob.com/>)
-- [Hubstaff Talen](<https://talent.hubstaff.com/search/jobs>)
-- [ManagerTrack](<https://www.managertrack.com/>)
-- [Pair with Care](<https://www.pairwithcare.com/jobs>)
+- [Hubstaff Talent](<https://hubstafftalent.net/search/jobs>)
 - [People-First Jobs](<https://peoplefirstjobs.com/jobs>)
 - [Plump](<https://plump.ai/>)
 - [Talentio (Denmark)](<https://talentio.dk/jobs>) — Denmark
@@ -657,26 +610,23 @@
 
 ## Education
 
-25 sources in this category.
+22 sources in this category.
 
-### Internships & Entry — 10
+### Internships & Entry — 8
 
-- [Beginner IT Jobs _(view)_](<https://www.beginneritjobs.com/>)
 - [College Recruiter job search site (New Zealand +5)](<https://www.CollegeRecruiter.com/>) — NZ, UK, Portugal, Switzerland, Singapore, Spain
 - [EUInternships](<https://euinternships.com/>)
 - [Internshala](<https://internshala.com/fresher-jobs>)
-- [InternshipsAI](<https://internshipsai.com/>)
 - [JobMate _(view)_](<https://entryleveljobs.me/>)
 - [Palpable Jobs _(view)_](<https://www.bepalpable.com/search-entry-level-jobs>)
 - [Remote Juniors](<https://remotejuniors.com/>) — Remote
 - [Student Job Board (Australia)](<https://www.studentjobboard.com.au/>) — Australia
 - [Talent Egg (Canada)](<https://talentegg.ca/>) — Canada
 
-### Teaching — 9
+### Teaching — 8
 
 - [Emplois en Education](<https://emploiseneducation.com/jobs>)
 - [Emprego no Esporte (Brazil +1)](<https://empregonoesporte.com.br/>) — Brazil, Portugal
-- [GetSportJobs (Brazil) _(view)_](<https://www.getsportjobs.com/>) — Brazil
 - [GotoGulf (United Arab Emirates) _(view)_](<https://gotogulf.com/>) — UAE
 - [Jobs In Education (Australia +1)](<https://jobsineducation.com/>) — Australia, Canada
 - [Online Education Jobs](<https://onlineeducationjobs.com/>)
@@ -725,15 +675,14 @@
 
 ## Industry Niche
 
-67 sources in this category.
+60 sources in this category.
 
-### Diversity & Inclusion — 22
+### Diversity & Inclusion — 21
 
 - [Barayamal (Australia +1)](<https://jobs.barayamal.com.au/>) — Australia, Canada
-- [Black Tech Jobs](<https://www.blacktechjobs.com/>)
 - [BlackJobCenter](<https://www.blackjobcenter.com/>)
 - [DisabilityConnect](<https://www.disabilityconnect.com/>)
-- [Diversify Tech](<https://www.diversifytech.co/job-board>)
+- [Diversify Tech](<https://www.diversifytech.com/job-board>)
 - [FreshTalent](<https://jobs.freshtalent.africa/>)
 - [Hire Newcomers Canada (Canada)](<https://hirenewcomerscanada.ca/>) — Canada
 - [HiredBySkill](<https://hiredbyskill.com/>)
@@ -752,7 +701,7 @@
 - [WorkplaceDiversity](<https://www.workplacediversity.com/>)
 - [Youth Job Board Canada (Canada)](<https://youthjobboardcanada.ca/>) — Canada
 
-### Outdoor & Seasonal — 15
+### Outdoor & Seasonal — 13
 
 - [Backpacker Job Board (Australia)](<https://www.backpackerjobboard.com.au/>) — Australia
 - [CoolWorks](<https://www.coolworks.com/search>)
@@ -766,9 +715,7 @@
 - [KitesurfOK](<https://kitesurfok.com/>)
 - [My Cruise Job](<https://mycruisejob.com/>)
 - [Myjobspace (New Zealand)](<https://www.myjobspace.co.nz/job-search>) — NZ
-- [Seek Shake (Portugal +2)](<https://seekshake.com/english-jobs>) — Portugal, Spain, Belgium
 - [Travel Massive (Australia +1)](<https://www.travelmassive.com/classifieds>) — Australia, USA
-- [Travel Tech Essentialist Job Board](<https://travel-tech-essentialist-jobs.pallet.com/jobs>)
 
 ### Science & Space — 11
 
@@ -784,10 +731,9 @@
 - [Space-Careers (Portugal +3)](<https://www.space-careers.com/>) — Portugal, Spain, Belgium, Germany
 - [We Work in Space](<https://www.weworkinspace.com/>)
 
-### Ecommerce — 2
+### Ecommerce — 1
 
 - [Ecommerce](<https://www.ecommerce.jobs/>)
-- [Ecommerce Jobs (United Kingdom)](<https://ecommercejobs.uk/>) — UK
 
 ### Property & Real Estate — 4
 
@@ -796,13 +742,12 @@
 - [Property Vendors](<https://propertyvendors.com/>)
 - [PropertyManagementJobs.com](<https://propertymanagementjobs.com/>)
 
-### Architecture & Engineering — 5
+### Architecture & Engineering — 4
 
 - [Architecture Social](<https://architecturesocial.com/>)
 - [ArchJobs (United Kingdom)](<https://www.archjobs.co.uk/>) — UK
 - [EuroEngineerJobs (Belgium +1)](<https://www.euroengineerjobs.com/>) — Belgium, Germany
 - [HelveJobs (Switzerland)](<https://helvejobs.com/>) — Switzerland
-- [Quantity Surveyor Jobs UK (United Kingdom)](<https://quantitysurveyorjobs.uk/>) — UK, Construction
 
 ### Sports — 4
 
@@ -811,19 +756,17 @@
 - [Just Soccer Jobs](<https://www.justsoccerjobs.com/>)
 - [Sportsjobs Online](<https://www.sportsjobs.online/>)
 
-### Aviation — 4
+### Aviation — 2
 
 - [AviaNation](<https://www.avianation.com/>)
-- [Drone Pilot Jobs (United Kingdom)](<https://dronepilotjobs.co.uk/>) — UK
-- [Pilot Jobs Today](<https://www.pilotjobs.today/>)
 - [Remote Crew](<https://remotecrew.io/jobs>) — Remote
 
 
 ## General Job Boards
 
-356 sources in this category.
+332 sources in this category.
 
-### Global — 134
+### Global — 121
 
 - [4 Days Week](<https://4dayweek.io/job-search>)
 - [Anywhere Remote Jobs](<https://anywhereremotejobs.com/>) — Remote
@@ -832,7 +775,6 @@
 - [Aura Jobs](<https://www.aurasocial.world/jobs>)
 - [Aworker](<https://aworker.io/>)
 - [BilingualJobs](<https://bilingualjobs.io/>)
-- [Bravo Hired](<https://www.bravohired.com/>)
 - [Career Vault](<https://careervault.io/>)
 - [Cerulean (China +2)](<https://ceruleanjobs.com/>) — China, Switzerland, Japan
 - [Coolstartupjobs](<https://www.coolstartupjobs.com/jobs/startup-companies>)
@@ -840,7 +782,6 @@
 - [Covesight](<https://covesight.com/remote-jobs>)
 - [DailyRemote](<https://dailyremote.com/>) — Remote
 - [Deel](<https://app.deel.com/>)
-- [Dorse](<https://dorse.io/>)
 - [DynamiteJobs](<https://www.dynamitejobs.com/>)
 - [Every Opening](<https://www.everyopening.com/>)
 - [Faith Driven Job](<https://www.faithdrivenjob.com/>)
@@ -865,7 +806,6 @@
 - [Jobgether](<https://jobgether.com/>)
 - [Jobicy](<https://jobicy.com/>)
 - [Jobnes](<https://jobnes.com/>)
-- [JobPlots](<https://jobplots.com/>)
 - [Jobs in SexTech](<https://jobsinsextech.com/>)
 - [JobScroller](<https://www.jobscroller.net/>)
 - [Jobspresso](<https://jobspresso.co/remote-work/>)
@@ -879,13 +819,11 @@
 - [meritt](<https://app.meritt.io/jobs>)
 - [Mikes Remote List](<https://www.mikesremotelist.com/>) — Remote
 - [My Jobscore](<https://myjobscore.com/search>)
-- [NoCommute Jobs](<https://www.nocommutejob.com/>)
 - [Nomad Careers (Australia +1)](<https://nomadcareers.online/>) — Australia, USA
-- [Omni Jobs](<https://omnijobs.co/>)
+- [Omni Jobs](<https://omnijobs.io/en>)
 - [Open Doors](<https://www.opendoorscareers.com/>)
 - [Open To Work Remote](<https://www.opentoworkremote.com/>) — Remote
 - [Oppurtuna](<https://oppurtuna.com/>)
-- [Pangian](<https://pangian.com/job-travel-remote>)
 - [Parlay Jobs](<https://www.parlayjobs.com/>)
 - [Part-Time Tech](<https://parttimetech.io/>)
 - [PeopleJobz](<https://www.peoplejobz.com/>)
@@ -897,20 +835,15 @@
 - [Remote](<https://remote.co/remote-jobs>) — Remote
 - [Remote Biz](<https://www.remote.biz/>) — Remote
 - [Remote Habits](<https://remotehabits.com/>) — Remote
-- [Remote Hunt](<https://remotehunt.com/>) — Remote
 - [Remote Job Express](<https://remotejobexpress.com/>) — Remote
 - [Remote Leaf](<https://remoteleaf.com/>) — Remote
 - [Remote OK](<https://remoteok.com/>) — Remote
-- [Remote Part-Time Jobs](<https://jobsparttimeremote.com/>) — Remote
-- [Remote Weekly](<https://remoteweekly.ai/portal/trending/this-month>) — Remote
-- [Remote Work Junkie Jobs](<https://jobs.remoteworkjunkie.com/>) — Remote
 - [Remote1stJobs](<https://www.remote1stjobs.com/>) — Remote
 - [Remote3](<https://remote3.co/>) — Remote
 - [Remote4Me](<https://remote4me.com/#jobs>) — Remote
 - [Remotebear](<https://remotebear.io/>) — Remote
 - [RemoteDog](<https://remotedog.co/>) — Remote
 - [Remotees](<https://getremotees.com/>) — Remote
-- [RemoteJobHuntBuddy](<https://remotejobhuntbuddy.com/>) — Remote
 - [RemoteJobs Org](<https://remotejobs.org/>) — Remote
 - [RemoteJobs.place](<https://www.remotejobs.place/>) — Remote
 - [RemoteJobSearch](<https://remotejobsearch.com/>) — Remote
@@ -930,7 +863,6 @@
 - [Simplify](<https://simplify.jobs/dashboard>)
 - [Skip The Drive](<https://www.skipthedrive.com/>)
 - [Smart Remote Jobs](<https://www.smartremotejobs.com/>) — Remote
-- [Stack Talent](<https://app.stack-talent.com/>)
 - [Talent Hop](<https://www.talenthop.com/>) — Remote
 - [The Job Applicant Perspective](<https://www.thejobapplicantperspective.com/>)
 - [The Remote Job](<https://www.theremotejob.co/>) — Remote
@@ -952,15 +884,13 @@
 - [WFHpad](<https://wfhpad.com/remote-jobs>) — Remote
 - [What Jobs](<https://www.whatjobs.com/international>)
 - [Work From Home Jobs](<https://workfromhomejobs.me/>) — Remote
-- [Work Outside Office](<https://workoutsideoffice.com/>)
 - [Working Async](<https://workingasync.io/>)
-- [Working Nomads](<https://www.workingnomads.co/>)
 - [WorkingNomads](<https://www.workingnomads.com/>)
 - [Workopolis](<https://www.workopolis.com/>)
 - [WorkWithVisa](<https://workwithvisa.com/>)
 - [YubHub](<https://yubhub.co/>)
 
-### Europe — 145
+### Europe — 141
 
 - [4 Day Work Week Jobs (Sweden)](<https://job.com.se/>) — Sweden
 - [Adria Solutions Jobs board (United Kingdom)](<https://jobs.adriasolutions.co.uk/>) — UK
@@ -978,7 +908,7 @@
 - [Alfred (Iceland)](<https://alfred.is/>) — Iceland
 - [Apec (France)](<https://www.apec.fr/>) — France
 - [Arbeitsagentur (Germany)](<https://web.arbeitsagentur.de/portal/metasuche/suche/information>) — Germany
-- [baito (Germany)](<https://getbaito.de/>) — Germany
+- [baito (Germany)](<https://www.getbaito.com/>) — Germany
 - [Bakeca Lavoro (Italy)](<https://www.bakeca.it/annunci/offerte-di-lavoro>) — Italy
 - [Brian's Job Search (Australia +16)](<https://briansjobsearch.com/>) — Australia, NZ, Singapore, Belgium, USA, Switzerland, Vietnam, Chile, Brazil, UK, Portugal, UAE, Japan, China, Canada, Germany, Spain
 - [Brunel (Netherlands)](<https://www.brunel.net/nl-nl>) — Netherlands
@@ -1015,7 +945,6 @@
 - [FINN (Norway)](<https://www.finn.no/job/browse.html>) — Norway
 - [Flagma (Italy)](<https://flagma.it/en/vacancies/>) — Italy
 - [Flagma (United States)](<https://flagma.com/vacancies/>) — USA
-- [Flexi Careers (United Kingdom)](<https://www.flexicareers.co.uk/>) — UK
 - [Francais Valencia Jobs (Spain)](<https://www.francaisvalencia.com/jobs>) — Spain
 - [Glassdoor (United Kingdom)](<https://www.glassdoor.co.uk/index.htm>) — UK
 - [Himalayas](<https://himalayas.app/>) — EU
@@ -1024,7 +953,6 @@
 - [InfoJobs (Spain)](<https://www.infojobs.net/>) — Spain
 - [Insolvo](<https://insolvo.com/>) — EU
 - [Interlinkjobs](<https://www.interlinkjobs.com/>)
-- [ItaloJobs](<https://italojobs.com/>)
 - [Job Bird Netherlands (Netherlands)](<https://www.jobbird.com/nl>) — Netherlands
 - [Jobbland (Sweden)](<https://jobbland.se/>) — Sweden
 - [Jobindex (Denmark)](<https://www.jobindex.dk/>) — Denmark
@@ -1033,7 +961,6 @@
 - [Jobrack](<https://jobrack.eu/>) — EU
 - [Jobrapido (Italy)](<https://it.jobrapido.com/>) — Italy
 - [Jobs Europe](<https://www.jobseurope.com/jobs>)
-- [Jobs Europe](<https://www.jobseurope.io/>)
 - [Jobs in Brussels (Switzerland)](<https://jobsin.brussels/>) — Switzerland
 - [Jobs.bg (Bulgaria)](<https://www.jobs.bg/>) — Bulgaria
 - [Jobs.ch (Switzerland)](<https://www.jobs.ch/en/>) — Switzerland
@@ -1105,7 +1032,6 @@
 - [Xing (Germany)](<https://www.xing.com/>) — Germany
 - [YourFirm (Germany)](<https://www.yourfirm.de/>) — Germany
 - [Zarplata.bg (Bulgaria)](<https://www.zaplata.bg/>) — Bulgaria
-- [Zortd](<https://www.zortd.com/>)
 - [Zuhausejobs (Germany)](<https://zuhausejobs.com/>) — Germany
 
 ### Ukraine — 10
@@ -1121,7 +1047,7 @@
 - [Robota.ua (Ukraine)](<https://robota.ua/>) — UA, Login
 - [Work.ua (Ukraine)](<https://www.work.ua/>) — UA, Login
 
-### Americas — 45
+### Americas — 41
 
 - [Avid Placement](<https://www.avidplacement.com/>)
 - [Bazar.club (United States)](<https://www.bazar.club/en/online/search?query=>) — USA
@@ -1132,8 +1058,7 @@
 - [Careerlink](<https://careerlink.com/>)
 - [DefenceJobs org](<https://www.defencejobs.org/>)
 - [Eluta (Canada)](<https://www.eluta.ca/jobs>) — Canada
-- [Froog](<https://froog.co/>)
-- [Gabless search group](<https://www.gablessearch.com/jobs>)
+- [Gabless search group](<https://gablessearch.com/>)
 - [Google Jobs (United States)](<https://www.google.com/about/careers/applications/jobs/results>) — USA
 - [Gotham Enterprises Ltd](<https://gothamenterprisesltd.com/>)
 - [iMPact Business Group](<https://jobs.impactbusinessgroup.com/>)
@@ -1149,11 +1074,8 @@
 - [MapleStack (Canada)](<https://maplestack.ca/>) — Canada
 - [MiGuru (Chile)](<https://miguru.ai/>) — Chile
 - [Monster](<https://www.monster.com/>)
-- [NinjaJobs](<https://ninjajobs.org/>)
-- [OpenMerit](<https://openmerit.co/>)
 - [Post Job Free](<https://www.postjobfree.com/search-jobs>)
 - [Randstat USA (United States)](<https://www.randstadusa.com/jobs/>) — USA
-- [Remote Jobs Feed (Canada)](<https://remotejobsfeed.com/>) — Canada, Remote
 - [RemoteWorkUSA](<https://remoteworkusa.com/>) — Remote
 - [Roc Search](<https://www.roc-search.com/job-search>)
 - [Simply Hired](<https://www.simplyhired.com/>)
@@ -1169,23 +1091,20 @@
 - [ZipRecruiter](<https://www.ziprecruiter.com/jobs-search>) — Login
 - [Znaidy (United States)](<https://znaidy.com/>) — USA
 
-### Asia-Pacific — 22
+### Asia-Pacific — 19
 
 - [Candid Jobs (New Zealand)](<https://candidjobs.co.nz/>) — NZ
-- [EmploymentJapan (Japan)](<https://www.employmentjapan.com/>) — Japan
+- [EJable (Japan)](<https://www.ejable.com/>) — Japan
 - [Expat Job Board (China)](<https://expatjobboard.com/>) — China
 - [Gippslander (Australia)](<https://gippslander.com.au/>) — Australia
 - [GrabJobs](<https://grabjobs.co/>)
 - [Gulf Talent (United Arab Emirates)](<https://www.gulftalent.com/>) — UAE
 - [JobBoard PK](<https://jobboard.pk/>)
-- [JobJob](<https://th.jobjob.io/>)
 - [Jobs by Abekus](<https://abekus.ai/public-job-search>)
-- [JobVacancyResult](<https://www.jobvacancyresult.com/jobs-in-delhi>)
+- [JobVacancyResult](<https://www.jobvacancyresult.com/>)
 - [JobXDubai (United Arab Emirates)](<https://jobxdubai.com/>) — UAE
-- [Latin Talent](<https://latintalent.io/jobs>)
 - [Naija Jobs](<https://naija.jobs/jobs>)
 - [Online Jobs PH](<https://www.onlinejobs.ph/>)
-- [OnlineJobs PH](<https://onlinejobsph.com/>)
 - [Remote DXB (United Arab Emirates)](<https://www.remotedxb.com/>) — UAE, Remote
 - [RemoteAfrica](<https://remoteafrica.io/>) — Remote
 - [Rework Times (Vietnam)](<https://www.reworktimes.com/>) — Vietnam
