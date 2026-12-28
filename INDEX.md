@@ -1,6 +1,6 @@
 # Job Catalog — readable index
 
-819 sources in 18 categories. Generated 2026-12-28 17:32 UTC from `data.json` (sha256 `449f57c09f710eb3…`).
+817 sources in 18 categories. Generated 2026-12-28 17:35 UTC from `data.json` (sha256 `de51adf5ca364dfb…`).
 
 `data.json` itself is not changed. Country in names, filled subcategories and the `(view)` note are display-only. `(view)` means the subcategory was added in this index because the data file has none.
 
@@ -8,7 +8,7 @@
 
 - [Development](#development) — 164
 - [AI & Data](#ai--data) — 27
-- [DevOps & Infra](#devops--infra) — 19
+- [DevOps & Infra](#devops--infra) — 18
 - [Design & Creative](#design--creative) — 28
 - [Product & PM](#product--pm) — 4
 - [Marketing & SEO](#marketing--seo) — 17
@@ -19,7 +19,7 @@
 - [Web3 & Crypto](#web3--crypto) — 21
 - [HR & Recruiting](#hr--recruiting) — 17
 - [Content & Writing](#content--writing) — 8
-- [Healthcare](#healthcare) — 21
+- [Healthcare](#healthcare) — 20
 - [Education](#education) — 22
 - [Government & NGO](#government--ngo) — 15
 - [Industry Niche](#industry-niche) — 60
@@ -220,13 +220,13 @@
 
 - [AI jobs](<https://www.aijobs.com/>)
 - [AI Jobster](<https://aijobster.work/>)
-- [Ai-jobs _(view)_](<https://ai-jobs.net/>)
 - [AITechRoles](<https://aitechroles.com/>)
 - [aitrainer work](<https://aitrainer.work/>)
 - [Bot Jobs](<https://bot-jobs.com/>)
 - [Data Science Jobs](<https://datasciencejobs.com/>)
 - [Deep Learning Jobs](<https://www.deeplearningjobs.com/>)
 - [ExploreJobs.ai](<https://explorejobs.ai/>) — AI, Startups
+- [Foorilla _(view)_](<https://foorilla.com/>)
 - [Jobs in AI](<https://jobsinai.com/>) — AI
 - [MLjobs](<https://mljobs.io/>)
 - [MoAIJobs](<https://www.moaijobs.com/>)
@@ -252,15 +252,14 @@
 
 ## DevOps & Infra
 
-19 sources in this category.
+18 sources in this category.
 
-### Security — 5
+### Security — 4
 
 - [AI Governance Jobs](<https://ai-governance-jobs.com/>)
 - [Cyber Jobs Hub](<https://www.cyberjobshub.com/>)
 - [Cyber Security Jobs](<https://www.cybersecurityjobsite.com/jobs>)
 - [Cyberlist](<https://cyberlist.co/>)
-- [infosec-jobs](<https://infosec-jobs.com/>)
 
 ### Cloud & Sysadmin — 11
 
@@ -578,15 +577,14 @@
 
 ## Healthcare
 
-21 sources in this category.
+20 sources in this category.
 
-### Nursing — 14
+### Nursing — 13
 
 - [Caregiver Post](<https://www.caregiverpost.com/>)
 - [Medical Job Board](<https://www.medicaljobboard.com/>)
 - [Medipros (Germany)](<https://medipros.de/>) — Germany
 - [MedJobList](<https://medjoblist.com/>)
-- [MedNomadJobs](<https://mednomadjobs.com/>)
 - [NurseRemotely](<https://www.nurseremotely.com/>) — Remote
 - [Physician Pivot](<https://www.physicianpivot.io/>)
 - [Remote Healthcare Jobs _(view)_](<https://remotehealthcarejobs.com/>) — Remote
@@ -770,7 +768,7 @@
 
 - [4 Days Week](<https://4dayweek.io/job-search>)
 - [Anywhere Remote Jobs](<https://anywhereremotejobs.com/>) — Remote
-- [AptHire](<https://apthire.com/>)
+- [Apartment Jobs](<https://apartmentjobs.com/>)
 - [Async Hub](<https://asynchub.io/>)
 - [Aura Jobs](<https://www.aurasocial.world/jobs>)
 - [Aworker](<https://aworker.io/>)

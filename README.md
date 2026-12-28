@@ -2,7 +2,7 @@
 
 # Job Catalog
 
-**819 curated job-search sources in 18 categories** — job boards, remote-first
+**817 curated job-search sources in 18 categories** — job boards, remote-first
 platforms, stack-specific boards, startups, gamedev, AI & Data, regional boards
 for Europe/US/Asia, plus niche and industry lists.
 
@@ -20,7 +20,7 @@ Focus: Moldova / EU market, entry to middle level. Everything is public.
 | Interactive catalog | [`catalog.html`](catalog.html) | download and double-click — works offline |
 | Readable index | [`INDEX.md`](INDEX.md) | browse here on GitHub, by category and subcategory |
 | Mind map | [`mindmap.md`](mindmap.md) | renders on GitHub; offline version: [`mindmap.html`](mindmap.html) |
-| Raw data | [`data.json`](data.json) | 819 sources, source of truth |
+| Raw data | [`data.json`](data.json) | 817 sources, source of truth |
 | Machine index | [`index.json`](index.json) | counts, categories, per-subcategory source list |
 | Flat index | [`index.jsonl`](index.jsonl) | one source per line, enriched |
 | Format | [`schema.json`](schema.json) | plain description of every field |
@@ -41,8 +41,8 @@ file, so it needs no internet.
 | 6 | [Design & Creative](INDEX.md#design--creative) | 28 | UX & Product Design, Creative & Art |
 | 7 | [Education](INDEX.md#education) | 22 | Internships & Entry, Teaching, Higher Ed |
 | 8 | [Web3 & Crypto](INDEX.md#web3--crypto) | 21 | Job Boards, Dev & Engineering, DeFi & DAO, Freelance & Bounties |
-| 9 | [Healthcare](INDEX.md#healthcare) | 21 | Nursing, Pharma & Biotech |
-| 10 | [DevOps & Infra](INDEX.md#devops--infra) | 19 | Security, Cloud & Sysadmin, Salesforce |
+| 9 | [Healthcare](INDEX.md#healthcare) | 20 | Nursing, Pharma & Biotech |
+| 10 | [DevOps & Infra](INDEX.md#devops--infra) | 18 | Security, Cloud & Sysadmin, Salesforce |
 | 11 | [HR & Recruiting](INDEX.md#hr--recruiting) | 17 | Recruiting & Sourcing, People & HR Ops |
 | 12 | [Marketing & SEO](INDEX.md#marketing--seo) | 17 | Digital Marketing, SEO & Content, MarTech & RevOps |
 | 13 | [Sales & BD](INDEX.md#sales--bd) | 13 | SDR & Lead Gen, Closers & High-Ticket |
@@ -75,7 +75,7 @@ Shape:
 - Use `index.jsonl` if you want a flat list: one source per line, already joined
   with category and subcategory names, plus display-only fields (`countries`,
   `regions`, `remote`, `subcategory`).
-- Use `index.json` to get category/subcategory counts without scanning 819 lines.
+- Use `index.json` to get category/subcategory counts without scanning 817 lines.
 - `schema.json` describes every field in plain words.
 - `data.json` is the source of truth and never changes when views are rebuilt.
 
@@ -89,7 +89,7 @@ python3 tools/build_views.py
 
 It reads `data.json`, writes `catalog.html`, `INDEX.md`, `mindmap.md`,
 `mindmap.html`, `index.json`, `index.jsonl`, `schema.json`, validates the result
-(all 819 URLs present, JSON parses, no personal data) and prints a summary.
+(all 817 URLs present, JSON parses, no personal data) and prints a summary.
 
 View-only enrichment does **not** touch `data.json`:
 

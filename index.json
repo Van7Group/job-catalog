@@ -1,16 +1,16 @@
 {
   "schema": "job-catalog-index-v1",
-  "generated_at": "2026-12-28 17:32 UTC",
+  "generated_at": "2026-12-28 17:35 UTC",
   "source": {
     "path": "data.json",
-    "sha256": "449f57c09f710eb3891189b91f2c30dc334e754dbb1bb160c4723290e00f6dc3",
-    "bytes": 163369,
-    "items": 819,
+    "sha256": "de51adf5ca364dfbdfb0794358d66f347b173c965dedc1734556cc843e847323",
+    "bytes": 163033,
+    "items": 817,
     "categories": 18,
     "modified": false
   },
   "counts": {
-    "items": 819,
+    "items": 817,
     "categories": 18,
     "subcategories": 60,
     "items_with_country": 283,
@@ -87,12 +87,12 @@
       "id": "devops",
       "name": "DevOps & Infra",
       "color": "#0ea5e9",
-      "count": 19,
+      "count": 18,
       "subcategories": [
         {
           "id": "sec",
           "name": "Security",
-          "count": 5,
+          "count": 4,
           "source": "data"
         },
         {
@@ -361,12 +361,12 @@
       "id": "med",
       "name": "Healthcare",
       "color": "#f43f5e",
-      "count": 21,
+      "count": 20,
       "subcategories": [
         {
           "id": "nursing",
           "name": "Nursing",
-          "count": 14,
+          "count": 13,
           "source": "data"
         },
         {
@@ -745,7 +745,7 @@
     },
     {
       "name": "No region tag",
-      "count": 439
+      "count": 437
     }
   ]
 }

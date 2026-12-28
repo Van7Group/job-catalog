@@ -4437,8 +4437,8 @@
     {
       "cat": "general",
       "id": "u1789743837964",
-      "name": "AptHire",
-      "url": "https://apthire.com/",
+      "name": "Apartment Jobs",
+      "url": "https://apartmentjobs.com/",
       "tags": [],
       "sub": "global"
     },
@@ -4597,8 +4597,8 @@
     {
       "cat": "ai",
       "id": "u1789743837988",
-      "name": "Ai-jobs",
-      "url": "https://ai-jobs.net/",
+      "name": "Foorilla",
+      "url": "https://foorilla.com/",
       "tags": []
     },
     {
@@ -5379,14 +5379,6 @@
       "url": "http://designjobs.careers/",
       "tags": [],
       "sub": "ux"
-    },
-    {
-      "cat": "devops",
-      "id": "u1789743838127",
-      "name": "infosec-jobs",
-      "url": "https://infosec-jobs.com/",
-      "tags": [],
-      "sub": "sec"
     },
     {
       "cat": "hr",
@@ -7044,14 +7036,6 @@
       "id": "u1789743838411",
       "name": "RNFA Jobs",
       "url": "https://www.rnfajobs.com/",
-      "tags": [],
-      "sub": "nursing"
-    },
-    {
-      "cat": "med",
-      "id": "u1789743838412",
-      "name": "MedNomadJobs",
-      "url": "https://mednomadjobs.com/",
       "tags": [],
       "sub": "nursing"
     },

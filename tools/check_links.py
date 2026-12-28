@@ -49,7 +49,7 @@ def classify(url: str, final: str, body: str) -> str:
     # Real job boards of the betting industry say "jobs" in the title.
     if HIJACK.search(head) and not re.search(r"job|career|hiring", head, re.I):
         return "hijacked"
-    if PARKED.search(body):
+    if PARKED.search(body) or "forsale" in final.lower():
         return "parked"
     return "ok" if site(url) == site(final) else "moved"
 

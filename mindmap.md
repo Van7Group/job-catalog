@@ -1,11 +1,11 @@
 # Job Catalog — mind map
 
-All 819 sources as 18 categories and their subcategories.
+All 817 sources as 18 categories and their subcategories.
 GitHub renders the tree below. Offline interactive version: `mindmap.html`.
 
 ```mermaid
 flowchart LR
-  root(["Job Catalog - 819 sources"])
+  root(["Job Catalog - 817 sources"])
   c0["Development<br/>164"]
   root --> c0
   c0_0["Remote-first<br/>32"]
@@ -26,9 +26,9 @@ flowchart LR
   c1 --> c1_0
   c1_1["Data and Analytics<br/>12"]
   c1 --> c1_1
-  c2["DevOps and Infra<br/>19"]
+  c2["DevOps and Infra<br/>18"]
   root --> c2
-  c2_0["Security<br/>5"]
+  c2_0["Security<br/>4"]
   c2 --> c2_0
   c2_1["Cloud and Sysadmin<br/>11"]
   c2 --> c2_1
@@ -110,9 +110,9 @@ flowchart LR
   c12 --> c12_0
   c12_1["YouTube and Video<br/>2"]
   c12 --> c12_1
-  c13["Healthcare<br/>21"]
+  c13["Healthcare<br/>20"]
   root --> c13
-  c13_0["Nursing<br/>14"]
+  c13_0["Nursing<br/>13"]
   c13 --> c13_0
   c13_1["Pharma and Biotech<br/>7"]
   c13 --> c13_1

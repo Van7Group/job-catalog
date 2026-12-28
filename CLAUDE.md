@@ -1,7 +1,7 @@
 # CLAUDE.md — repository guide
 
 ## What this repo is
-A public catalog of 819 job-search sources in 18 categories, for humans and for
+A public catalog of 817 job-search sources in 18 categories, for humans and for
 AI agents. There is no application to run: a build script, tests and static files.
 
 ## Source of truth
