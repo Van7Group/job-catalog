@@ -1,15 +1,7 @@
 # Job Catalog
 
-**817 curated job-search sources in 18 categories** — job boards, remote-first
-platforms, stack-specific boards, startups, gamedev, AI & Data, regional boards
-for Europe/US/Asia, plus niche and industry lists.
-
-The same catalog is made for two readers:
-
-- **for a human** — a searchable offline page and a readable Markdown index;
-- **for a machine** — one JSON file plus flat JSON/JSONL indexes with a small schema.
-
-Focus: Moldova / EU market, entry to middle level. Everything is public.
+**817 curated job-search sources in 18 categories**, with a focus on Moldova and the EU, entry to middle level.
+Available as a searchable offline page, a Markdown index and JSON.
 
 ## Open it
 
